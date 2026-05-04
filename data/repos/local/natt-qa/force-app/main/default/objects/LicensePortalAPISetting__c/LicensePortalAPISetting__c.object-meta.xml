@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customSettingsType>Hierarchy</customSettingsType>
+    <description>Stores authentication credentials for the License Portal API integration (End Pint Url, API Key). Used by Apex to obtain authentication tokens.</description>
+    <enableFeeds>false</enableFeeds>
+    <label>License Portal API Setting</label>
+    <visibility>Public</visibility>
+</CustomObject>

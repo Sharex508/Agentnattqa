@@ -1,0 +1,316 @@
+{
+  "question": "give me the names of validation rules on Account",
+  "intent": "validation_rule_list",
+  "routing_family": "validation_rules_queries",
+  "handler": "validation_rules",
+  "resolved": {
+    "object_name": "Account",
+    "field_name": null,
+    "full_field_name": null,
+    "metadata_type": null,
+    "metadata_folder": null,
+    "endpoint": null,
+    "token": "Account",
+    "approval_process_name": null,
+    "approval_process_full_name": null,
+    "confidence": 0.85
+  },
+  "answer_lines": [
+    "Validation rules on Account: 17",
+    "- Account_Name_should_be_less_than_30_char",
+    "- CONTAINER_Geolocation_cannot_be_blank",
+    "- CONTAINER_Mailing_address_cant_edited",
+    "- CONTAINER_Provide_Valid_Agreement_Date",
+    "- CTBR_Cannot_Modify_Account_Name",
+    "- CTM_Cannot_Modify_Account_Name",
+    "- Customer_Name_25_Characters_Only",
+    "- NATT_AR_Manager_Submit_For_Approval",
+    "- NATT_AccountNameLenLess32",
+    "- NATT_Business_Unit_Mandatory_Fields",
+    "- NATT_Cannot_Create_and_Edit_Account",
+    "- NATT_Cannot_Modify_DS_or_Internal_Name",
+    "- NATT_Cannot_Modify_Dealer_Or_Group_Name",
+    "- NATT_Division_Mandatory_Fields",
+    "- NATT_Reason_for_Standing",
+    "- NATT_Region_Mandatory_Fields",
+    "- Name_Not_Editable_By_Community_Users"
+  ],
+  "evidence": [
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/Account_Name_should_be_less_than_30_char.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "Account_Name_should_be_less_than_30_char",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/CONTAINER_Geolocation_cannot_be_blank.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "CONTAINER_Geolocation_cannot_be_blank",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/CONTAINER_Mailing_address_cant_edited.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "CONTAINER_Mailing_address_cant_edited",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/CONTAINER_Provide_Valid_Agreement_Date.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "CONTAINER_Provide_Valid_Agreement_Date",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/CTBR_Cannot_Modify_Account_Name.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "CTBR_Cannot_Modify_Account_Name",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/CTM_Cannot_Modify_Account_Name.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "CTM_Cannot_Modify_Account_Name",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/Customer_Name_25_Characters_Only.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "Customer_Name_25_Characters_Only",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_AR_Manager_Submit_For_Approval.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_AR_Manager_Submit_For_Approval",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_AccountNameLenLess32.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_AccountNameLenLess32",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Business_Unit_Mandatory_Fields.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Business_Unit_Mandatory_Fields",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Cannot_Create_and_Edit_Account.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Cannot_Create_and_Edit_Account",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Cannot_Modify_DS_or_Internal_Name.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Cannot_Modify_DS_or_Internal_Name",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Cannot_Modify_Dealer_Or_Group_Name.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Cannot_Modify_Dealer_Or_Group_Name",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Division_Mandatory_Fields.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Division_Mandatory_Fields",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Reason_for_Standing.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Reason_for_Standing",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Region_Mandatory_Fields.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Region_Mandatory_Fields",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Account/validationRules/Name_Not_Editable_By_Community_Users.validationRule-meta.xml",
+      "line_no": null,
+      "snippet": "Name_Not_Editable_By_Community_Users",
+      "confidence": 1.0
+    }
+  ],
+  "items": [
+    {
+      "object_name": "Account",
+      "rule_name": "Account_Name_should_be_less_than_30_char",
+      "active": 1,
+      "error_condition": "If ( \n( NATT_Record_Type_Developer_Name__c == 'MX_Customer') && \n( Len(Name) > 30 ), true,false)",
+      "error_message": "Account Name cannot be more than 30 characters, please update the account name.",
+      "path": "force-app/main/default/objects/Account/validationRules/Account_Name_should_be_less_than_30_char.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "CONTAINER_Geolocation_cannot_be_blank",
+      "active": 0,
+      "error_condition": "AND( \nOR( ISBLANK(CONTAINER_Service_Center_Geolocation__Latitude__s),\nISBLANK(CONTAINER_Service_Center_Geolocation__Longitude__s)),\nOR(RecordType.DeveloperName = 'CONTAINER_Authorized_Service_Provider',\nRecordType.DeveloperName = 'CONTAINER_Repair_Co_Terminal'),\nNOT( $Permission.CONTAINER_Bypass_Validation_Rule )\n)",
+      "error_message": "Service Center Geolocation is required",
+      "path": "force-app/main/default/objects/Account/validationRules/CONTAINER_Geolocation_cannot_be_blank.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "CONTAINER_Mailing_address_cant_edited",
+      "active": 0,
+      "error_condition": "AND(\nOR(\nNOT(ISBLANK(CONTAINER_Mailing_Street__c)),\nNOT(ISBLANK(CONTAINER_Mailing_City__c)),\nNOT(ISBLANK(CONTAINER_Mailing_State__c)),\nNOT(ISBLANK(CONTAINER_Mailing_Zip_Postal_Code__c)),\nNOT(ISBLANK(CONTAINER_Mailing_Country__c))\n),\nCONTAINER_Same_as_location_address__c,\nOR(RecordType.DeveloperName = 'CONTAINER_Authorized_Service_Provider',\nRecordType.DeveloperName = 'CONTAINER_Repair_Co_Terminal'),\nNOT( $Permission.CONTAINER_Bypass_Validation_Rule )\n)",
+      "error_message": "Mailing Address cannot not be editable when Same as location is marked true",
+      "path": "force-app/main/default/objects/Account/validationRules/CONTAINER_Mailing_address_cant_edited.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "CONTAINER_Provide_Valid_Agreement_Date",
+      "active": 1,
+      "error_condition": "AND(\nNOT($Permission.CONTAINER_Bypass_Validation_Rule),\nOR(Not(ISNUMBER(CONTAINER_Field_Service_Center_Agreement__c)),\nLEN(CONTAINER_Field_Service_Center_Agreement__c) <> 4),\nRecordType.DeveloperName = 'CONTAINER_Authorized_Service_Provider',\nNOT(ISBLANK(CONTAINER_Field_Service_Center_Agreement__c))\n)",
+      "error_message": "Please enter a valid Year.",
+      "path": "force-app/main/default/objects/Account/validationRules/CONTAINER_Provide_Valid_Agreement_Date.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "CTBR_Cannot_Modify_Account_Name",
+      "active": 1,
+      "error_condition": "AND(\nISCHANGED(Name),\nOR(\nAND(\nRecordType.DeveloperName = \"CTBR_Dealer\",\n$Profile.Name <> \"CTBR Customer Master Responsible\"\n)\n,\nOR(\nRecordType.DeveloperName = \"CTBR_Customer\",\nRecordType.DeveloperName = \"CTBR_Competitor\"\n))\n)",
+      "error_message": "You are not allowed to modify this Account Name.",
+      "path": "force-app/main/default/objects/Account/validationRules/CTBR_Cannot_Modify_Account_Name.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "CTM_Cannot_Modify_Account_Name",
+      "active": 1,
+      "error_condition": "AND(ISCHANGED(Name), RecordType.DeveloperName = \"MX_Dealer\", $Profile.Name <> \"CTM Customer Master Responsible\")",
+      "error_message": "You are not allowed to modify this Account Name.",
+      "path": "force-app/main/default/objects/Account/validationRules/CTM_Cannot_Modify_Account_Name.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "Customer_Name_25_Characters_Only",
+      "active": 0,
+      "error_condition": "AND(RecordType.Name = 'Customer',\n    LEN(Name) > 25)",
+      "error_message": "Customer Name should be less than 25 characters only",
+      "path": "force-app/main/default/objects/Account/validationRules/Customer_Name_25_Characters_Only.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "NATT_AR_Manager_Submit_For_Approval",
+      "active": 1,
+      "error_condition": "AND(\nISBLANK(NATT_AR_Manager__c),\nNATT_Send_for_Approval__c = TRUE\n)",
+      "error_message": "You must include an A/R Manager to Send For Approval.",
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_AR_Manager_Submit_For_Approval.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "NATT_AccountNameLenLess32",
+      "active": 0,
+      "error_condition": "AND(\n\tLen(Name)>32,\n\tOR(\n\t\t$RecordType.Name=\"Dealer\",\n\t\t$RecordType.Name=\"Customer\",\n\t\t$RecordType.Name=\"NATT Group Ownership\",\n                $RecordType.Name=\"NATT OEM\"\n\t))",
+      "error_message": "Account Name field length cannot exceed 32 characters",
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_AccountNameLenLess32.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "NATT_Business_Unit_Mandatory_Fields",
+      "active": 1,
+      "error_condition": "AND(\nISPICKVAL(NATT_Organization__c,\"\"),\nNOT(CONTAINS(RecordType.DeveloperName, 'CONTAINER')),\nNOT(CONTAINS(RecordType.DeveloperName, 'NAOCAP_Customer')),\nNOT( $Permission.NATT_Bypass_Validation_Rule)\n)",
+      "error_message": "Business Unit field is mandatory.",
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Business_Unit_Mandatory_Fields.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "NATT_Cannot_Create_and_Edit_Account",
+      "active": 1,
+      "error_condition": "$User.NATT_Inactive_Contact__c",
+      "error_message": "Inactive Contacts are not allowed to Create or Edit Accounts",
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Cannot_Create_and_Edit_Account.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "NATT_Cannot_Modify_DS_or_Internal_Name",
+      "active": 1,
+      "error_condition": "And($Permission.NATT_Bypass_Direct_Sale_Account_Name = false,\nISCHANGED(Name),\nOR(RecordType.DeveloperName = \"NATT_OEM\",RecordType.DeveloperName = \"Internal\")\n)",
+      "error_message": "You don't have permission to modify this Account Name",
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Cannot_Modify_DS_or_Internal_Name.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "NATT_Cannot_Modify_Dealer_Or_Group_Name",
+      "active": 1,
+      "error_condition": "And($Permission.NATT_Bypass_Dealer_Account_Name = false,\nISCHANGED(Name),\nOR(RecordType.DeveloperName = \"Dealer\",RecordType.DeveloperName = \"NATT_Group_Ownership\")\n\n)",
+      "error_message": "You don't have permission to modify this Dealer Account Name",
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Cannot_Modify_Dealer_Or_Group_Name.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "NATT_Division_Mandatory_Fields",
+      "active": 1,
+      "error_condition": "AND(\nISPICKVAL(NATT_Division__c,\"\"),\nNOT(CONTAINS(RecordType.DeveloperName, 'CONTAINER')),\nNOT(CONTAINS(RecordType.DeveloperName, 'NAOCAP_Customer')),\nNOT( $Permission.NATT_Bypass_Validation_Rule)\n)",
+      "error_message": "Division field is mandatory.",
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Division_Mandatory_Fields.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "NATT_Reason_for_Standing",
+      "active": 1,
+      "error_condition": "AND($RecordType.DeveloperName = \"Dealer\", NATT_Dealer_Not_in_Good_Standing__c = False, NOT(ISBLANK(NATT_Reason_for_Standing__c)))",
+      "error_message": "You may only add 'Reason of Standing' if 'Dealer Not in Good Standing' is checked.",
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Reason_for_Standing.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "NATT_Region_Mandatory_Fields",
+      "active": 1,
+      "error_condition": "AND(\nISPICKVAL(NATT_Region__c,\"\"),\nNOT(CONTAINS(RecordType.DeveloperName, 'CONTAINER')),\nNOT(CONTAINS(RecordType.DeveloperName, 'NAOCAP_Customer')),\nNOT( $Permission.NATT_Bypass_Validation_Rule)\n)",
+      "error_message": "Region field is mandatory.",
+      "path": "force-app/main/default/objects/Account/validationRules/NATT_Region_Mandatory_Fields.validationRule-meta.xml"
+    },
+    {
+      "object_name": "Account",
+      "rule_name": "Name_Not_Editable_By_Community_Users",
+      "active": 1,
+      "error_condition": "AND( ISCHANGED(Name), CONTAINS($Profile.Name, 'Community'), CONTAINS($Profile.Name, 'NATT'), OR( NATT_Record_Type_Developer_Name__c=='Dealer',\nNATT_Record_Type_Developer_Name__c=='NATT_Group_Ownership',\nNATT_Record_Type_Developer_Name__c=='NATT_OEM'))",
+      "error_message": "Account name can only be changed by an administrator.",
+      "path": "force-app/main/default/objects/Account/validationRules/Name_Not_Editable_By_Community_Users.validationRule-meta.xml"
+    }
+  ],
+  "count": 17,
+  "error": null,
+  "llm_used": false,
+  "llm_model": null,
+  "llm_calls": 0,
+  "llm_mode": "disabled",
+  "llm_mode_requested": "disabled",
+  "llm_mode_used": "disabled",
+  "llm_prompt_tokens_est": null,
+  "llm_latency_ms": null,
+  "ollama_latency_ms": null,
+  "llm_error": null,
+  "ollama_error": null,
+  "evidence_pack_stats": null,
+  "llm_answer": null,
+  "llm_answer_lines": [],
+  "deterministic_answer_lines": [
+    "Validation rules on Account: 17",
+    "- Account_Name_should_be_less_than_30_char",
+    "- CONTAINER_Geolocation_cannot_be_blank",
+    "- CONTAINER_Mailing_address_cant_edited",
+    "- CONTAINER_Provide_Valid_Agreement_Date",
+    "- CTBR_Cannot_Modify_Account_Name",
+    "- CTM_Cannot_Modify_Account_Name",
+    "- Customer_Name_25_Characters_Only",
+    "- NATT_AR_Manager_Submit_For_Approval",
+    "- NATT_AccountNameLenLess32",
+    "- NATT_Business_Unit_Mandatory_Fields",
+    "- NATT_Cannot_Create_and_Edit_Account",
+    "- NATT_Cannot_Modify_DS_or_Internal_Name",
+    "- NATT_Cannot_Modify_Dealer_Or_Group_Name",
+    "- NATT_Division_Mandatory_Fields",
+    "- NATT_Reason_for_Standing",
+    "- NATT_Region_Mandatory_Fields",
+    "- Name_Not_Editable_By_Community_Users"
+  ]
+}

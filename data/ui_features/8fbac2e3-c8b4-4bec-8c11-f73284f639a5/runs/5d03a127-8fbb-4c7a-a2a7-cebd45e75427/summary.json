@@ -1,0 +1,18 @@
+{
+  "run_id": "5d03a127-8fbb-4c7a-a2a7-cebd45e75427",
+  "feature_id": "8fbac2e3-c8b4-4bec-8c11-f73284f639a5",
+  "feature_name": "NATT NPS Feedback Record Review",
+  "target_org_alias": null,
+  "started_ts": "2026-04-30T10:36:28Z",
+  "status": "FAILED",
+  "error": "Page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL\nCall log:\n  - navigating to \"/lightning/o/nps_Feedback__c/list\", waiting until \"domcontentloaded\"\n",
+  "finished_ts": "2026-04-30T10:36:29Z",
+  "current_url": "about:blank",
+  "step_results": [],
+  "artifacts": {
+    "artifact_root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/5d03a127-8fbb-4c7a-a2a7-cebd45e75427",
+    "trace_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/5d03a127-8fbb-4c7a-a2a7-cebd45e75427/trace/5d03a127-8fbb-4c7a-a2a7-cebd45e75427.zip",
+    "video_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/5d03a127-8fbb-4c7a-a2a7-cebd45e75427/video/page@428f054fe7404ba611e81b0cc3e978b8.webm",
+    "screenshot_root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/5d03a127-8fbb-4c7a-a2a7-cebd45e75427/screenshots"
+  }
+}

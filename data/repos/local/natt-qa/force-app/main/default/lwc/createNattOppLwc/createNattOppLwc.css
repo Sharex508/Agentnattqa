@@ -1,0 +1,104 @@
+.custom-container{
+	color : black;
+}
+/* Make Quick Action modal wider */
+:host {
+  --slds-c-modal-width: 95vw;
+  --slds-c-modal-max-width: 95vw;
+}
+
+/* Give screen-2 datatable more height with scroll */
+.products-table {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+
+.slds-table {
+  font-size: 0.85rem;
+}
+
+.slds-cell-fixed {
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+}
+.req {
+  color: #c23934; 
+  margin-right: 4px;
+  font-weight: 700;
+}
+
+.slds-table td {
+  vertical-align: top;
+}
+
+/* Screen 2 table scroll fix */
+.datatable-container {
+  max-height: 45vh;          /* controls vertical scroll height */
+  overflow-y: auto;          /* vertical scroll */
+  /*margin-bottom: 1rem;*/
+}
+
+.datatable-inner {
+  min-width: 100%;      /* horizontal scroll */
+}
+
+/* Screen 3 - keep buttons visible, scroll only table */
+.screen3-table-scroll {
+    max-height: 45vh;     /* controls visible height */
+    overflow-y: auto;     /* vertical scrollbar */
+    overflow-x: auto;     /* horizontal scroll if needed */
+}
+
+/* REMOVE modal-level scrollbar */
+:host ::ng-deep .slds-modal__content {
+    overflow-y: hidden;
+}
+
+
+
+
+
+
+
+/* Screen 2 layout */
+.screen2-layout {
+    display: flex;
+    flex-direction: column;
+    height: 80vh; /* constrains modal body */
+}
+
+/* Datatable scroll container */
+.screen2-table-scroll {
+    flex: 1;                /* takes remaining height */
+    /*--overflow-y: auto;  --     /* ONLY scrollbar */
+    overflow-x: auto;
+}
+/* Ensure the horizontal scroller doesn't change width calculations */
+.slds-scrollable_x {
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+/* Make wrapper not distort table width */
+.datatable-inner {
+    display: inline-block;
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Prevent padding/border from causing header/body drift */
+.datatable-container,
+.datatable-inner {
+    box-sizing: border-box;
+}
+
+
+
+
+/* Screen 4 - requested ship dates */
+.screen4-table-scroll {
+    max-height: 45vh;
+    overflow-y: auto;
+    overflow-x: auto;
+}

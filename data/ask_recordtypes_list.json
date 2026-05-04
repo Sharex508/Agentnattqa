@@ -1,0 +1,197 @@
+{
+  "question": "List record types on Opportunity",
+  "intent": "meta_inventory_list",
+  "routing_family": "meta_inventory",
+  "handler": "meta_inventory_list",
+  "resolved": {
+    "object_name": "Opportunity",
+    "field_name": null,
+    "full_field_name": null,
+    "metadata_type": "recordType",
+    "metadata_folder": "objects",
+    "endpoint": null,
+    "token": "Opportunity",
+    "approval_process_name": null,
+    "approval_process_full_name": null,
+    "confidence": 0.85,
+    "metadata_scope": "GLOBAL",
+    "metadata_child_folder": null,
+    "metadata_alias": "record types"
+  },
+  "answer_lines": [
+    "recordType on Opportunity: 10",
+    "- CONTAINER_Opportunity",
+    "- CTBR_BluEdge",
+    "- CTBR_Units",
+    "- Container_BluEdge",
+    "- MX_Units",
+    "- NATT_Direct_Sales",
+    "- NATT_Opportunity_BluEdge",
+    "- NATT_Opportunity_Parts",
+    "- NATT_Opportunity_Units",
+    "- NATT_Opportunity_eSolutions"
+  ],
+  "evidence": [
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "CONTAINER_Opportunity",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CTBR_BluEdge.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "CTBR_BluEdge",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CTBR_Units.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "CTBR_Units",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/Container_BluEdge.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "Container_BluEdge",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/MX_Units.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "MX_Units",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/NATT_Direct_Sales.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Direct_Sales",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/NATT_Opportunity_BluEdge.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Opportunity_BluEdge",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/NATT_Opportunity_Parts.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Opportunity_Parts",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/NATT_Opportunity_Units.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Opportunity_Units",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/NATT_Opportunity_eSolutions.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "NATT_Opportunity_eSolutions",
+      "confidence": 1.0
+    }
+  ],
+  "items": [
+    {
+      "name": "CONTAINER_Opportunity",
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "object_name": null,
+      "type_key": "recordType",
+      "scope": "GLOBAL"
+    },
+    {
+      "name": "CTBR_BluEdge",
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CTBR_BluEdge.recordType-meta.xml",
+      "object_name": null,
+      "type_key": "recordType",
+      "scope": "GLOBAL"
+    },
+    {
+      "name": "CTBR_Units",
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CTBR_Units.recordType-meta.xml",
+      "object_name": null,
+      "type_key": "recordType",
+      "scope": "GLOBAL"
+    },
+    {
+      "name": "Container_BluEdge",
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/Container_BluEdge.recordType-meta.xml",
+      "object_name": null,
+      "type_key": "recordType",
+      "scope": "GLOBAL"
+    },
+    {
+      "name": "MX_Units",
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/MX_Units.recordType-meta.xml",
+      "object_name": null,
+      "type_key": "recordType",
+      "scope": "GLOBAL"
+    },
+    {
+      "name": "NATT_Direct_Sales",
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/NATT_Direct_Sales.recordType-meta.xml",
+      "object_name": null,
+      "type_key": "recordType",
+      "scope": "GLOBAL"
+    },
+    {
+      "name": "NATT_Opportunity_BluEdge",
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/NATT_Opportunity_BluEdge.recordType-meta.xml",
+      "object_name": null,
+      "type_key": "recordType",
+      "scope": "GLOBAL"
+    },
+    {
+      "name": "NATT_Opportunity_Parts",
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/NATT_Opportunity_Parts.recordType-meta.xml",
+      "object_name": null,
+      "type_key": "recordType",
+      "scope": "GLOBAL"
+    },
+    {
+      "name": "NATT_Opportunity_Units",
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/NATT_Opportunity_Units.recordType-meta.xml",
+      "object_name": null,
+      "type_key": "recordType",
+      "scope": "GLOBAL"
+    },
+    {
+      "name": "NATT_Opportunity_eSolutions",
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/NATT_Opportunity_eSolutions.recordType-meta.xml",
+      "object_name": null,
+      "type_key": "recordType",
+      "scope": "GLOBAL"
+    }
+  ],
+  "count": 10,
+  "error": null,
+  "llm_used": false,
+  "llm_model": null,
+  "llm_calls": 0,
+  "llm_mode": "disabled",
+  "llm_mode_requested": "disabled",
+  "llm_mode_used": "disabled",
+  "llm_prompt_tokens_est": null,
+  "llm_latency_ms": null,
+  "ollama_latency_ms": null,
+  "llm_error": null,
+  "ollama_error": null,
+  "evidence_pack_stats": null,
+  "llm_answer": null,
+  "llm_answer_lines": [],
+  "deterministic_answer_lines": [
+    "recordType on Opportunity: 10",
+    "- CONTAINER_Opportunity",
+    "- CTBR_BluEdge",
+    "- CTBR_Units",
+    "- Container_BluEdge",
+    "- MX_Units",
+    "- NATT_Direct_Sales",
+    "- NATT_Opportunity_BluEdge",
+    "- NATT_Opportunity_Parts",
+    "- NATT_Opportunity_Units",
+    "- NATT_Opportunity_eSolutions"
+  ]
+}

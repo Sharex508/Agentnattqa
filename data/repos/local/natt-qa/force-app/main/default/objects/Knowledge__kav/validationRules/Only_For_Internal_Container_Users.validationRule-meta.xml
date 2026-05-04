@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Only_For_Internal_Container_Users</fullName>
+    <active>true</active>
+    <description>Don&apos;t send to License portal</description>
+    <errorConditionFormula>AND(
+  CONTAINER_Internal__c = TRUE,
+  OR(
+    Send_To_Container_Link_Mobile__c = TRUE,
+    CONTAINER_External__c = TRUE,   
+    NOT(ISBLANK(TEXT(Showing_on_Main_Page__c)))
+  )
+)</errorConditionFormula>
+    <errorMessage>Since “Internal” is selected, External access and Mobile visibility are not allowed. Please clear External, ContainerLink APP, Region, and Main Page fields.</errorMessage>
+</ValidationRule>

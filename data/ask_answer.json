@@ -1,0 +1,1054 @@
+{
+  "question": "how many flows on AccountBrand",
+  "intent": "count_type_on_object",
+  "routing_family": "generic",
+  "handler": "evidence_by_object",
+  "resolved": {
+    "object_name": "AccountBrand",
+    "field_name": null,
+    "full_field_name": null,
+    "metadata_type": "Flow",
+    "metadata_folder": "flows",
+    "endpoint": null,
+    "token": "AccountBrand",
+    "approval_process_name": null,
+    "approval_process_full_name": null,
+    "confidence": 0.85,
+    "target": "AccountBrand",
+    "target_type": "OBJECT",
+    "target_found": true
+  },
+  "answer_lines": [
+    "Record-triggered flows on AccountBrand: 0",
+    "Flows that touch AccountBrand fields: 0"
+  ],
+  "evidence": [],
+  "items": [],
+  "count": 0,
+  "error": null,
+  "dossier": {
+    "target": {
+      "raw": "AccountBrand",
+      "found": true,
+      "type": "OBJECT",
+      "name": "AccountBrand",
+      "path": null,
+      "suggestions": []
+    },
+    "summary_counts": {
+      "hotspots": 20,
+      "writers": 0,
+      "readers": 0,
+      "automations": 0,
+      "security_surface": 20,
+      "integration_surface": 5,
+      "ui_surface": 0,
+      "refs": 50,
+      "graph_edges_considered": 1735373
+    },
+    "top_hotspots": [
+      {
+        "node_type": "OBJECT",
+        "name": "SBQQ__Quote__c",
+        "path": null,
+        "depth": 2,
+        "confidence": 0.9,
+        "in_degree": 90115,
+        "out_degree": 0,
+        "degree": 90115,
+        "score": 22637.75
+      },
+      {
+        "node_type": "OBJECT",
+        "name": "SBQQ__QuoteLine__c",
+        "path": null,
+        "depth": 2,
+        "confidence": 0.9,
+        "in_degree": 55558,
+        "out_degree": 0,
+        "degree": 55558,
+        "score": 13998.5
+      },
+      {
+        "node_type": "OBJECT",
+        "name": "Account",
+        "path": null,
+        "depth": 2,
+        "confidence": 0.9,
+        "in_degree": 45527,
+        "out_degree": 0,
+        "degree": 45527,
+        "score": 11490.75
+      },
+      {
+        "node_type": "OBJECT",
+        "name": "Order",
+        "path": null,
+        "depth": 2,
+        "confidence": 0.9,
+        "in_degree": 35269,
+        "out_degree": 0,
+        "degree": 35269,
+        "score": 8926.25
+      },
+      {
+        "node_type": "OBJECT",
+        "name": "Case",
+        "path": null,
+        "depth": 2,
+        "confidence": 0.9,
+        "in_degree": 30346,
+        "out_degree": 0,
+        "degree": 30346,
+        "score": 7695.5
+      },
+      {
+        "node_type": "OBJECT",
+        "name": "Product2",
+        "path": null,
+        "depth": 2,
+        "confidence": 0.9,
+        "in_degree": 29936,
+        "out_degree": 0,
+        "degree": 29936,
+        "score": 7593.0
+      },
+      {
+        "node_type": "OBJECT",
+        "name": "SBQQ__Theme__c",
+        "path": null,
+        "depth": 2,
+        "confidence": 0.9,
+        "in_degree": 27906,
+        "out_degree": 0,
+        "degree": 27906,
+        "score": 7085.5
+      },
+      {
+        "node_type": "OBJECT",
+        "name": "OrderItem",
+        "path": null,
+        "depth": 2,
+        "confidence": 0.6,
+        "in_degree": 22163,
+        "out_degree": 0,
+        "degree": 22163,
+        "score": 5646.75
+      },
+      {
+        "node_type": "OBJECT",
+        "name": "Asset",
+        "path": null,
+        "depth": 2,
+        "confidence": 0.9,
+        "in_degree": 21561,
+        "out_degree": 0,
+        "degree": 21561,
+        "score": 5499.25
+      },
+      {
+        "node_type": "OBJECT",
+        "name": "SBQQ__ProductOption__c",
+        "path": null,
+        "depth": 2,
+        "confidence": 0.9,
+        "in_degree": 18024,
+        "out_degree": 0,
+        "degree": 18024,
+        "score": 4615.0
+      },
+      {
+        "node_type": "PROFILE",
+        "name": "Customer Community User",
+        "path": "force-app/main/default/profiles/Customer Community User.profile-meta.xml",
+        "depth": 1,
+        "confidence": 0.95,
+        "in_degree": 0,
+        "out_degree": 16747,
+        "degree": 16747,
+        "score": 4396.25
+      },
+      {
+        "node_type": "PROFILE",
+        "name": "External Identity User",
+        "path": "force-app/main/default/profiles/External Identity User.profile-meta.xml",
+        "depth": 1,
+        "confidence": 0.95,
+        "in_degree": 0,
+        "out_degree": 16745,
+        "degree": 16745,
+        "score": 4395.75
+      },
+      {
+        "node_type": "PROFILE",
+        "name": "NAC Super User",
+        "path": "force-app/main/default/profiles/NAC Super User.profile-meta.xml",
+        "depth": 1,
+        "confidence": 0.95,
+        "in_degree": 0,
+        "out_degree": 16180,
+        "degree": 16180,
+        "score": 4254.5
+      },
+      {
+        "node_type": "PROFILE",
+        "name": "Container_WebToLead_1 Profile",
+        "path": "force-app/main/default/profiles/Container_WebToLead_1 Profile.profile-meta.xml",
+        "depth": 1,
+        "confidence": 0.95,
+        "in_degree": 0,
+        "out_degree": 16076,
+        "degree": 16076,
+        "score": 4228.5
+      },
+      {
+        "node_type": "PROFILE",
+        "name": "Admin",
+        "path": "force-app/main/default/profiles/Admin.profile-meta.xml",
+        "depth": 1,
+        "confidence": 0.95,
+        "in_degree": 0,
+        "out_degree": 16019,
+        "degree": 16019,
+        "score": 4214.25
+      },
+      {
+        "node_type": "PROFILE",
+        "name": "NATT Account Super User",
+        "path": "force-app/main/default/profiles/NATT Account Super User.profile-meta.xml",
+        "depth": 1,
+        "confidence": 0.95,
+        "in_degree": 0,
+        "out_degree": 16009,
+        "degree": 16009,
+        "score": 4211.75
+      },
+      {
+        "node_type": "PROFILE",
+        "name": "NATT Accounts Read Only",
+        "path": "force-app/main/default/profiles/NATT Accounts Read Only.profile-meta.xml",
+        "depth": 1,
+        "confidence": 0.95,
+        "in_degree": 0,
+        "out_degree": 16000,
+        "degree": 16000,
+        "score": 4209.5
+      },
+      {
+        "node_type": "PROFILE",
+        "name": "NAC Sales",
+        "path": "force-app/main/default/profiles/NAC Sales.profile-meta.xml",
+        "depth": 1,
+        "confidence": 0.95,
+        "in_degree": 0,
+        "out_degree": 15999,
+        "degree": 15999,
+        "score": 4209.25
+      },
+      {
+        "node_type": "PROFILE",
+        "name": "NATT Field Staff",
+        "path": "force-app/main/default/profiles/NATT Field Staff.profile-meta.xml",
+        "depth": 1,
+        "confidence": 0.95,
+        "in_degree": 0,
+        "out_degree": 15986,
+        "degree": 15986,
+        "score": 4206.0
+      },
+      {
+        "node_type": "PROFILE",
+        "name": "CONTAINER Sales",
+        "path": "force-app/main/default/profiles/CONTAINER Sales.profile-meta.xml",
+        "depth": 1,
+        "confidence": 0.95,
+        "in_degree": 0,
+        "out_degree": 15975,
+        "degree": 15975,
+        "score": 4203.25
+      }
+    ],
+    "writers": [],
+    "readers": [],
+    "automations": [],
+    "security_surface": [
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "Admin",
+        "src_path": "force-app/main/default/profiles/Admin.profile-meta.xml",
+        "snippet": "allowRead=True;allowEdit=True;modifyAll=True;viewAll=True",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "Analytics Cloud Integration User",
+        "src_path": "force-app/main/default/profiles/Analytics Cloud Integration User.profile-meta.xml",
+        "snippet": "allowRead=True;allowEdit=False;modifyAll=False;viewAll=True",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "Analytics Cloud Security User",
+        "src_path": "force-app/main/default/profiles/Analytics Cloud Security User.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "Anypoint Integration",
+        "src_path": "force-app/main/default/profiles/Anypoint Integration.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "B2B Customer Community User",
+        "src_path": "force-app/main/default/profiles/B2B Customer Community User.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "B2B Reordering Portal Buyer Profile",
+        "src_path": "force-app/main/default/profiles/B2B Reordering Portal Buyer Profile.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "B2B User for Testing",
+        "src_path": "force-app/main/default/profiles/B2B User for Testing.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "Boomi Integration",
+        "src_path": "force-app/main/default/profiles/Boomi Integration.profile-meta.xml",
+        "snippet": "allowRead=True;allowEdit=True;modifyAll=True;viewAll=True",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "Brazil SAP Integration",
+        "src_path": "force-app/main/default/profiles/Brazil SAP Integration.profile-meta.xml",
+        "snippet": "allowRead=True;allowEdit=True;modifyAll=True;viewAll=True",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "Business Admin",
+        "src_path": "force-app/main/default/profiles/Business Admin.profile-meta.xml",
+        "snippet": "allowRead=True;allowEdit=True;modifyAll=True;viewAll=True",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "CGI Administrator",
+        "src_path": "force-app/main/default/profiles/CGI Administrator.profile-meta.xml",
+        "snippet": "allowRead=True;allowEdit=True;modifyAll=True;viewAll=True",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "CONTAINER Administrator",
+        "src_path": "force-app/main/default/profiles/CONTAINER Administrator.profile-meta.xml",
+        "snippet": "allowRead=True;allowEdit=True;modifyAll=True;viewAll=True",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "CONTAINER External Commissioning Agent",
+        "src_path": "force-app/main/default/profiles/CONTAINER External Commissioning Agent.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "CONTAINER Integration",
+        "src_path": "force-app/main/default/profiles/CONTAINER Integration.profile-meta.xml",
+        "snippet": "allowRead=True;allowEdit=True;modifyAll=True;viewAll=True",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "CONTAINER Sales",
+        "src_path": "force-app/main/default/profiles/CONTAINER Sales.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "CONTAINER Service",
+        "src_path": "force-app/main/default/profiles/CONTAINER Service.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "CPQ Integration User",
+        "src_path": "force-app/main/default/profiles/CPQ Integration User.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "CTBR Customer Master Responsible",
+        "src_path": "force-app/main/default/profiles/CTBR Customer Master Responsible.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "CTBR Customer",
+        "src_path": "force-app/main/default/profiles/CTBR Customer.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      },
+      {
+        "ref_type": "OBJECT",
+        "ref_key": "AccountBrand",
+        "src_name": "CTBR Full Access Community",
+        "src_path": "force-app/main/default/profiles/CTBR Full Access Community.profile-meta.xml",
+        "snippet": "allowRead=False;allowEdit=False;modifyAll=False;viewAll=False",
+        "confidence": 1.0
+      }
+    ],
+    "integration_surface": [
+      {
+        "surface": "folder_count",
+        "name": "connectedApps",
+        "path": null,
+        "count": 5
+      },
+      {
+        "surface": "folder_count",
+        "name": "authproviders",
+        "path": null,
+        "count": 10
+      },
+      {
+        "surface": "folder_count",
+        "name": "corsWhitelistOrigins",
+        "path": null,
+        "count": 2
+      },
+      {
+        "surface": "folder_count",
+        "name": "cspTrustedSites",
+        "path": null,
+        "count": 13
+      },
+      {
+        "surface": "folder_count",
+        "name": "remoteSiteSettings",
+        "path": null,
+        "count": 1
+      }
+    ],
+    "ui_surface": [],
+    "refs": [
+      {
+        "path": "force-app/main/default/profiles/Admin.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48773,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Analytics Cloud Integration User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48477,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Analytics Cloud Security User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48475,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Anypoint Integration.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48594,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/B2B Customer Community User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48517,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/B2B Reordering Portal Buyer Profile.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48503,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/B2B User for Testing.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48503,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Boomi Integration.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48527,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Brazil SAP Integration.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48507,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Business Admin.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48550,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CGI Administrator.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48680,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CONTAINER Administrator.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48599,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CONTAINER External Commissioning Agent.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48549,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CONTAINER Integration.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 49008,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CONTAINER Sales.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48705,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CONTAINER Service.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48536,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CPQ Integration User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48522,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTBR Customer Master Responsible.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48505,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTBR Customer.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48503,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTBR Full Access Community.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48630,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTBR General Manager.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48505,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTBR IT Support.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48505,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTBR Manager.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48505,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTBR Restricted Access.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48602,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTBR Sales Manager.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48505,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTBR Sales User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48505,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTBR Storefront Profile.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48594,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTBR Support User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48505,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM Accounts Read Only.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48505,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM Case Users.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48591,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM Customer Community User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48503,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM Customer Master Responsible.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48593,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM Full Access Community.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48528,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM General Manager.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48553,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM IT Support.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48553,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM Manager.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48505,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM Sales Director.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48553,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM Sales User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48553,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM Storefront Profile.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48493,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/CTM Support User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48553,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Carrier SolutionCenter Profile.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48594,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Chatter External User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48595,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Chatter Free User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48595,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Chatter Moderator User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48595,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/ContainerLink SolutionCenter Profile.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48594,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Container_WebToLead Profile.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48594,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Container_WebToLead_1 Profile.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 49212,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/ContractManager.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48505,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Customer Community Plus User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 48503,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      },
+      {
+        "path": "force-app/main/default/profiles/Customer Community User.profile-meta.xml",
+        "folder": "profiles",
+        "line_no": 50307,
+        "ref_kind": "OBJECT",
+        "ref_value": "AccountBrand",
+        "snippet": "<object>AccountBrand</object>",
+        "confidence": 0.9
+      }
+    ],
+    "unknowns": [],
+    "evidence_paths": [
+      "force-app/main/default/profiles/Customer Community User.profile-meta.xml",
+      "force-app/main/default/profiles/External Identity User.profile-meta.xml",
+      "force-app/main/default/profiles/NAC Super User.profile-meta.xml",
+      "force-app/main/default/profiles/Container_WebToLead_1 Profile.profile-meta.xml",
+      "force-app/main/default/profiles/Admin.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Account Super User.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Accounts Read Only.profile-meta.xml",
+      "force-app/main/default/profiles/NAC Sales.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Field Staff.profile-meta.xml",
+      "force-app/main/default/profiles/CONTAINER Sales.profile-meta.xml",
+      "force-app/main/default/profiles/Analytics Cloud Integration User.profile-meta.xml",
+      "force-app/main/default/profiles/Analytics Cloud Security User.profile-meta.xml",
+      "force-app/main/default/profiles/Anypoint Integration.profile-meta.xml",
+      "force-app/main/default/profiles/B2B Customer Community User.profile-meta.xml",
+      "force-app/main/default/profiles/B2B Reordering Portal Buyer Profile.profile-meta.xml",
+      "force-app/main/default/profiles/B2B User for Testing.profile-meta.xml",
+      "force-app/main/default/profiles/Boomi Integration.profile-meta.xml",
+      "force-app/main/default/profiles/Brazil SAP Integration.profile-meta.xml",
+      "force-app/main/default/profiles/Business Admin.profile-meta.xml",
+      "force-app/main/default/profiles/CGI Administrator.profile-meta.xml",
+      "force-app/main/default/profiles/CONTAINER Administrator.profile-meta.xml",
+      "force-app/main/default/profiles/CONTAINER External Commissioning Agent.profile-meta.xml",
+      "force-app/main/default/profiles/CONTAINER Integration.profile-meta.xml",
+      "force-app/main/default/profiles/CONTAINER Service.profile-meta.xml",
+      "force-app/main/default/profiles/CPQ Integration User.profile-meta.xml",
+      "force-app/main/default/profiles/CTBR Customer Master Responsible.profile-meta.xml",
+      "force-app/main/default/profiles/CTBR Customer.profile-meta.xml",
+      "force-app/main/default/profiles/CTBR Full Access Community.profile-meta.xml",
+      "force-app/main/default/profiles/CTBR General Manager.profile-meta.xml",
+      "force-app/main/default/profiles/CTBR IT Support.profile-meta.xml",
+      "force-app/main/default/profiles/CTBR Manager.profile-meta.xml",
+      "force-app/main/default/profiles/CTBR Restricted Access.profile-meta.xml",
+      "force-app/main/default/profiles/CTBR Sales Manager.profile-meta.xml",
+      "force-app/main/default/profiles/CTBR Sales User.profile-meta.xml",
+      "force-app/main/default/profiles/CTBR Storefront Profile.profile-meta.xml",
+      "force-app/main/default/profiles/CTBR Support User.profile-meta.xml",
+      "force-app/main/default/profiles/CTM Accounts Read Only.profile-meta.xml",
+      "force-app/main/default/profiles/CTM Case Users.profile-meta.xml",
+      "force-app/main/default/profiles/CTM Customer Community User.profile-meta.xml",
+      "force-app/main/default/profiles/CTM Customer Master Responsible.profile-meta.xml",
+      "force-app/main/default/profiles/CTM Full Access Community.profile-meta.xml",
+      "force-app/main/default/profiles/CTM General Manager.profile-meta.xml",
+      "force-app/main/default/profiles/CTM IT Support.profile-meta.xml",
+      "force-app/main/default/profiles/CTM Manager.profile-meta.xml",
+      "force-app/main/default/profiles/CTM Sales Director.profile-meta.xml",
+      "force-app/main/default/profiles/CTM Sales User.profile-meta.xml",
+      "force-app/main/default/profiles/CTM Storefront Profile.profile-meta.xml",
+      "force-app/main/default/profiles/CTM Support User.profile-meta.xml",
+      "force-app/main/default/profiles/Carrier SolutionCenter Profile.profile-meta.xml",
+      "force-app/main/default/profiles/Chatter External User.profile-meta.xml",
+      "force-app/main/default/profiles/Chatter Free User.profile-meta.xml",
+      "force-app/main/default/profiles/Chatter Moderator User.profile-meta.xml",
+      "force-app/main/default/profiles/ContainerLink SolutionCenter Profile.profile-meta.xml",
+      "force-app/main/default/profiles/Container_WebToLead Profile.profile-meta.xml",
+      "force-app/main/default/profiles/ContractManager.profile-meta.xml",
+      "force-app/main/default/profiles/Customer Community Plus User.profile-meta.xml",
+      "force-app/main/default/profiles/Do Not Use - NATT PPG B2B Admins.profile-meta.xml",
+      "force-app/main/default/profiles/Do Not Use - NATT PPG Customer Service.profile-meta.xml",
+      "force-app/main/default/profiles/Do Not Use - NATT PPG Product Support.profile-meta.xml",
+      "force-app/main/default/profiles/Einstein Agent User.profile-meta.xml",
+      "force-app/main/default/profiles/Guest License User.profile-meta.xml",
+      "force-app/main/default/profiles/HBI Leads SPIF Profile.profile-meta.xml",
+      "force-app/main/default/profiles/HBI SPIFF.profile-meta.xml",
+      "force-app/main/default/profiles/Identity User.profile-meta.xml",
+      "force-app/main/default/profiles/MX Full Access Community.profile-meta.xml",
+      "force-app/main/default/profiles/MarketingProfile.profile-meta.xml",
+      "force-app/main/default/profiles/Minimum Access - API Only Integrations.profile-meta.xml",
+      "force-app/main/default/profiles/Minimum Access - Salesforce.profile-meta.xml",
+      "force-app/main/default/profiles/NA Containers Marketplace Profile.profile-meta.xml",
+      "force-app/main/default/profiles/NAC Customer Community Profile.profile-meta.xml",
+      "force-app/main/default/profiles/NAC Customer Service.profile-meta.xml",
+      "force-app/main/default/profiles/NAC Product Support.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Associate With Tavant Community.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Associate Without Tavant Community.profile-meta.xml",
+      "force-app/main/default/profiles/NATT CSR Profile.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Core Return Location.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Customer Service.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Dealer Master User.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Direct Sales Community.profile-meta.xml",
+      "force-app/main/default/profiles/NATT End Customer Community.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Full Access Community.profile-meta.xml",
+      "force-app/main/default/profiles/NATT PPG B2B Admin.profile-meta.xml",
+      "force-app/main/default/profiles/NATT PPG B2B Admins - OLD DO NOT USE.profile-meta.xml",
+      "force-app/main/default/profiles/NATT PPG Customer Service.profile-meta.xml",
+      "force-app/main/default/profiles/NATT PPG Product Support.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Partner Community User.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Parts Only Community.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Parts Sales.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Parts and Service Community.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Product Support.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Sales Only Community.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Technical Community.profile-meta.xml",
+      "force-app/main/default/profiles/NATT Warranty Only Community.profile-meta.xml",
+      "force-app/main/default/profiles/Partner Community User.profile-meta.xml",
+      "force-app/main/default/profiles/Performance Parts Profile.profile-meta.xml",
+      "force-app/main/default/profiles/Read Only.profile-meta.xml",
+      "force-app/main/default/profiles/Sales Insights Integration User.profile-meta.xml",
+      "force-app/main/default/profiles/Salesforce API Only System Integrations.profile-meta.xml",
+      "force-app/main/default/profiles/SalesforceIQ Integration User.profile-meta.xml",
+      "force-app/main/default/profiles/SolutionManager.profile-meta.xml",
+      "force-app/main/default/profiles/Standard.profile-meta.xml",
+      "force-app/main/default/profiles/StandardAul.profile-meta.xml",
+      "force-app/main/default/profiles/TES Administrator.profile-meta.xml",
+      "force-app/main/default/profiles/TES Customer.profile-meta.xml",
+      "force-app/main/default/profiles/TES Storefront Profile.profile-meta.xml",
+      "force-app/main/default/profiles/TorriAPI.profile-meta.xml",
+      "force-app/main/default/profiles/TransicoldStore Profile.profile-meta.xml",
+      "force-app/main/default/profiles/UCP Profile.profile-meta.xml",
+      "force-app/main/default/profiles/UnitLookup Profile.profile-meta.xml"
+    ],
+    "cache_hit": true,
+    "generated_at": "2026-04-22T12:23:51.420988+00:00"
+  },
+  "llm_used": false,
+  "llm_model": null,
+  "llm_calls": 0,
+  "llm_mode": "disabled",
+  "llm_mode_requested": "disabled",
+  "llm_mode_used": "disabled",
+  "llm_prompt_tokens_est": null,
+  "llm_latency_ms": null,
+  "ollama_latency_ms": null,
+  "llm_error": null,
+  "ollama_error": null,
+  "evidence_pack_stats": null,
+  "llm_answer": null,
+  "llm_answer_lines": [],
+  "deterministic_answer_lines": [
+    "Record-triggered flows on AccountBrand: 0",
+    "Flows that touch AccountBrand fields: 0"
+  ]
+}

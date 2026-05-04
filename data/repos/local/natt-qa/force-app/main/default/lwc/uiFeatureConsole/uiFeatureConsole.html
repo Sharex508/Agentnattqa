@@ -1,0 +1,304 @@
+<template>
+    <section class="console-shell">
+        <div class="hero">
+            <div>
+                <p class="eyebrow">UI Feature Replay</p>
+                <h1>Agent Feature Console</h1>
+                <p class="hero-copy">Save repeatable Salesforce UI flows, replay them through Playwright, and inspect evidence from the same workspace.</p>
+            </div>
+            <template if:true={isLoading}>
+                <lightning-spinner size="small" alternative-text="Loading"></lightning-spinner>
+            </template>
+            <template if:true={isRunning}>
+                <lightning-spinner size="small" alternative-text="Running"></lightning-spinner>
+            </template>
+        </div>
+
+        <div class="grid">
+            <aside class="sidebar">
+                <div class="card">
+                    <p class="section-label">Environment</p>
+                    <p class="strong">{environmentOrgLabel}</p>
+                    <p class="muted">{environmentDomainLabel}</p>
+                    <p class="muted">Backend Endpoint</p>
+                    <p class="strong">{endpointBase}</p>
+                    <lightning-button class="button-gap" label="Refresh Features" variant="neutral" onclick={handleRefreshFeatures}></lightning-button>
+                </div>
+
+                <div class="card">
+                    <p class="section-label">Automation Feature</p>
+                    <lightning-combobox
+                        name="selectedCatalogKey"
+                        label="Feature Family"
+                        value={selectedCatalogKey}
+                        options={catalogOptions}
+                        onchange={handleCatalogChange}
+                    ></lightning-combobox>
+                    <template if:true={selectedCatalog}>
+                        <p class="strong">{selectedCatalog.name}</p>
+                        <p class="muted">{selectedCatalogSavedCountLabel}</p>
+                        <p class="muted">{selectedCatalog.description}</p>
+                    </template>
+                </div>
+
+                <div class="card">
+                    <p class="section-label">Saved Features</p>
+                    <div class="sidebar-actions">
+                        <lightning-button label="New Feature" variant="neutral" onclick={handleResetEditor}></lightning-button>
+                    </div>
+                    <template if:true={hasFeatures}>
+                        <template for:each={filteredFeatureList} for:item="feature">
+                            <button key={feature.feature_id} class="feature-row" data-id={feature.feature_id} onclick={handleSelectFeature}>
+                                <span class="feature-name">{feature.name}</span>
+                                <span class="feature-meta">{feature.last_run_status}</span>
+                            </button>
+                        </template>
+                    </template>
+                    <template if:false={hasFeatures}>
+                        <p class="muted">{noFeaturesMessage}</p>
+                    </template>
+                </div>
+
+                <div class="card">
+                    <p class="section-label">Run History</p>
+                    <template if:true={hasRuns}>
+                        <template for:each={runList} for:item="run">
+                            <div key={run.run_id} class="run-row">
+                                <span class="feature-name">{run.status}</span>
+                                <span class="feature-meta">{run.updated_ts}</span>
+                            </div>
+                        </template>
+                    </template>
+                    <template if:false={hasRuns}>
+                        <p class="muted">No runs recorded.</p>
+                    </template>
+                </div>
+            </aside>
+
+            <div class="main">
+                <div class="card">
+                    <p class="section-label">Run</p>
+                    <p class="muted">Run the selected feature with the saved login and environment context.</p>
+                    <template if:true={showAdvanced}>
+                        <div class="form-grid">
+                            <lightning-input name="runTimeoutMs" type="number" label="Timeout (ms)" value={runTimeoutMs} onchange={handleInputChange}></lightning-input>
+                        </div>
+                        <div class="toggle-row">
+                            <lightning-input name="runHeadless" type="toggle" label="Headless" checked={runHeadless} onchange={handleInputChange}></lightning-input>
+                            <lightning-input name="runRecordVideo" type="toggle" label="Record Video" checked={runRecordVideo} onchange={handleInputChange}></lightning-input>
+                            <lightning-input name="runRecordTrace" type="toggle" label="Record Trace" checked={runRecordTrace} onchange={handleInputChange}></lightning-input>
+                        </div>
+                    </template>
+                    <div class="button-row">
+                        <lightning-button label="Run Feature" variant="brand" onclick={handleRunFeature}></lightning-button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <p class="section-label">Live Progress</p>
+                    <template if:true={hasLiveProgress}>
+                        <div class="progress-summary">
+                            <p class="strong">Status: {liveRunStatus}</p>
+                            <p class="muted">Current step: {liveCurrentStep}</p>
+                        </div>
+                        <template if:true={hasLiveRecordRefs}>
+                            <div class="record-block">
+                                <p class="section-subtitle">Records Touched</p>
+                                <template for:each={liveRecordRefs} for:item="recordRef">
+                                    <div key={recordRef.record_id} class="record-row">
+                                        <span class="feature-name">{recordRef.object_api_name}</span>
+                                        <span class="feature-meta">{recordRef.record_id}</span>
+                                    </div>
+                                </template>
+                            </div>
+                        </template>
+                        <div class="record-block">
+                            <p class="section-subtitle">Executed Steps</p>
+                            <template for:each={executedStepRows} for:item="step">
+                                <div key={step.key} class="step-row">
+                                    <div class="step-main">
+                                        <span class="feature-name">{step.name}</span>
+                                        <template if:true={step.detail}>
+                                            <span class="step-detail">{step.detail}</span>
+                                        </template>
+                                    </div>
+                                    <span class="feature-meta">{step.status}</span>
+                                </div>
+                            </template>
+                        </div>
+                    </template>
+                    <template if:false={hasLiveProgress}>
+                        <p class="muted">Run a feature to see live execution progress.</p>
+                    </template>
+                </div>
+
+                <div class="card">
+                    <p class="section-label">Artifacts</p>
+                    <p class="muted artifact-help">{artifactHelpText}</p>
+                    <template if:true={artifacts}>
+                        <div class="artifact-links">
+                            <template if:true={artifacts.summaryUrl}>
+                                <a href={artifacts.summaryUrl} target="_blank">Open Summary</a>
+                            </template>
+                            <template if:true={artifacts.videoUrl}>
+                                <a href={artifacts.videoUrl} target="_blank">Open Video</a>
+                            </template>
+                            <template if:true={artifacts.traceUrl}>
+                                <a href={artifacts.traceUrl} target="_blank">Open Trace</a>
+                            </template>
+                        </div>
+                        <template if:true={hasScreenshots}>
+                            <div class="screenshot-grid">
+                                <template for:each={screenshotArtifacts} for:item="shot">
+                                    <a key={shot.path} href={shot.resolvedUrl} target="_blank" class="screenshot-link">{shot.name}</a>
+                                </template>
+                            </div>
+                        </template>
+                    </template>
+                    <template if:false={artifacts}>
+                        <p class="muted">Run a feature to collect screenshots, video, and trace artifacts.</p>
+                    </template>
+                </div>
+
+                <div class="card">
+                    <p class="section-label">Feature Definition</p>
+                    <div class="editor-header">
+                        <template if:true={hasSelectedFeature}>
+                            <p class="selected-feature">Editing: {selectedFeatureName}</p>
+                        </template>
+                        <div class="header-actions">
+                            <lightning-button label={advancedButtonLabel} variant="neutral" onclick={handleToggleAdvanced}></lightning-button>
+                            <lightning-button label={secondaryButtonLabel} variant="neutral" onclick={handleResetEditor}></lightning-button>
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <lightning-combobox
+                            name="selectedCatalogKey"
+                            label="Feature Family"
+                            value={selectedCatalogKey}
+                            options={catalogOptions}
+                            onchange={handleCatalogChange}
+                        ></lightning-combobox>
+                        <lightning-input name="featureName" label="Feature Name" value={featureName} onchange={handleInputChange}></lightning-input>
+                        <lightning-input name="targetOrgAlias" label="Target Org Alias" value={targetOrgAlias} onchange={handleInputChange} placeholder="NATTQA"></lightning-input>
+                    </div>
+                    <lightning-textarea name="featureDescription" label="Description" value={featureDescription} onchange={handleInputChange}></lightning-textarea>
+                    <lightning-textarea name="notes" label="Change Notes" value={notes} onchange={handleInputChange}></lightning-textarea>
+                    <div class="step-editor">
+                        <div class="editor-header">
+                            <p class="section-subtitle">Process Steps</p>
+                            <lightning-button label="Add Step" variant="neutral" onclick={handleAddStep}></lightning-button>
+                        </div>
+                        <template for:each={editableSteps} for:item="step">
+                            <div key={step.uiKey} class="step-editor-row">
+                                <div class="step-toolbar">
+                                    <span class="step-index">Step {step.uiIndex}</span>
+                                    <span class="change-pill">{step.changeLabel}</span>
+                                    <div class="step-actions">
+                                        <lightning-button-icon icon-name="utility:up" alternative-text="Move up" title="Move up" data-index={step.zeroIndex} onclick={handleMoveStepUp}></lightning-button-icon>
+                                        <lightning-button-icon icon-name="utility:down" alternative-text="Move down" title="Move down" data-index={step.zeroIndex} onclick={handleMoveStepDown}></lightning-button-icon>
+                                        <lightning-button-icon icon-name="utility:delete" alternative-text="Remove step" title="Remove step" data-index={step.zeroIndex} onclick={handleRemoveStep}></lightning-button-icon>
+                                    </div>
+                                </div>
+                                <div class="form-grid">
+                                    <lightning-input
+                                        label="Step Name"
+                                        value={step.name}
+                                        data-index={step.zeroIndex}
+                                        data-field="name"
+                                        onchange={handleStepFieldChange}
+                                    ></lightning-input>
+                                    <lightning-combobox
+                                        label="Action"
+                                        value={step.action}
+                                        options={stepActionOptions}
+                                        data-index={step.zeroIndex}
+                                        data-field="action"
+                                        onchange={handleStepFieldChange}
+                                    ></lightning-combobox>
+                                    <lightning-input
+                                        label="URL"
+                                        value={step.url}
+                                        data-index={step.zeroIndex}
+                                        data-field="url"
+                                        onchange={handleStepFieldChange}
+                                    ></lightning-input>
+                                    <lightning-input
+                                        label="Selector"
+                                        value={step.selector}
+                                        data-index={step.zeroIndex}
+                                        data-field="selector"
+                                        onchange={handleStepFieldChange}
+                                    ></lightning-input>
+                                    <lightning-input
+                                        label="Value"
+                                        value={step.value}
+                                        data-index={step.zeroIndex}
+                                        data-field="value"
+                                        onchange={handleStepFieldChange}
+                                    ></lightning-input>
+                                    <lightning-input
+                                        label="Expected Text"
+                                        value={step.text}
+                                        data-index={step.zeroIndex}
+                                        data-field="text"
+                                        onchange={handleStepFieldChange}
+                                    ></lightning-input>
+                                    <lightning-input
+                                        type="number"
+                                        label="Timeout (ms)"
+                                        value={step.timeout_ms}
+                                        data-index={step.zeroIndex}
+                                        data-field="timeout_ms"
+                                        onchange={handleStepFieldChange}
+                                    ></lightning-input>
+                                    <lightning-input
+                                        type="toggle"
+                                        label="Screenshot After"
+                                        checked={step.screenshot_after}
+                                        data-index={step.zeroIndex}
+                                        data-field="screenshot_after"
+                                        onchange={handleStepFieldChange}
+                                    ></lightning-input>
+                                </div>
+                                <lightning-textarea
+                                    label="Step Notes"
+                                    value={step.notes}
+                                    data-index={step.zeroIndex}
+                                    data-field="notes"
+                                    onchange={handleStepFieldChange}
+                                ></lightning-textarea>
+                            </div>
+                        </template>
+                        <template if:true={hasRemovedSteps}>
+                            <div class="removed-block">
+                                <p class="section-subtitle">Removed Steps</p>
+                                <template for:each={removedStepRows} for:item="step">
+                                    <div key={step.key} class="removed-row">{step.name}</div>
+                                </template>
+                            </div>
+                        </template>
+                    </div>
+                    <template if:true={showAdvanced}>
+                        <div class="advanced-block">
+                            <div class="form-grid">
+                                <lightning-input name="appName" label="Lightning App" value={appName} onchange={handleInputChange} placeholder="Carrier Assets"></lightning-input>
+                                <lightning-input name="pageContext" label="Page Context" value={pageContext} onchange={handleInputChange} placeholder="Account record page"></lightning-input>
+                                <lightning-input name="startUrl" label="Start URL" value={startUrl} onchange={handleInputChange} placeholder="/lightning/r/Account/..."></lightning-input>
+                                <lightning-combobox name="loginMode" label="Login Mode" value={loginMode} options={loginModeOptions} onchange={handleInputChange}></lightning-combobox>
+                            </div>
+                            <lightning-input name="metadataProjectDir" label="Metadata Project Directory (optional)" value={metadataProjectDir} onchange={handleInputChange}></lightning-input>
+                            <lightning-textarea name="expectedOutcomesText" label="Expected Outcomes (one per line)" value={expectedOutcomesText} onchange={handleInputChange}></lightning-textarea>
+                            <lightning-input name="tagsText" label="Tags (comma separated)" value={tagsText} onchange={handleInputChange}></lightning-input>
+                            <lightning-textarea name="stepsJsonText" label="Advanced Steps JSON" value={stepsJsonText} onchange={handleInputChange}></lightning-textarea>
+                        </div>
+                    </template>
+                    <div class="button-row">
+                        <lightning-button label={secondaryButtonLabel} variant="neutral" onclick={handleResetEditor}></lightning-button>
+                        <lightning-button label={saveButtonLabel} variant="brand" onclick={handleSaveFeature}></lightning-button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</template>

@@ -1,0 +1,82 @@
+{
+  "run_id": "ecb9b2fd-0632-4bcc-90d7-a65c124a6d4a",
+  "feature_id": "8fbac2e3-c8b4-4bec-8c11-f73284f639a5",
+  "feature_name": "NATT NPS Feedback Record Review",
+  "target_org_alias": "NATTQA",
+  "started_ts": "2026-05-04T03:13:32Z",
+  "status": "PASSED",
+  "finished_ts": "2026-05-04T03:13:42Z",
+  "current_url": "https://carrier-global--nattqa.sandbox.lightning.force.com/lightning/r/Case/500dz000007n7qoAAA/view",
+  "step_results": [
+    {
+      "step_index": 0,
+      "step_name": "Allow Lightning redirect to settle",
+      "action_type": "wait_for",
+      "selector": null,
+      "expected_text": null,
+      "status": "PASSED",
+      "started_ts": "2026-05-04T03:13:33Z",
+      "finished_ts": "2026-05-04T03:13:39Z",
+      "screenshot_path": null,
+      "error_text": null,
+      "result": {
+        "waited_ms": 6000
+      }
+    },
+    {
+      "step_index": 1,
+      "step_name": "Open sample response",
+      "action_type": "goto",
+      "selector": null,
+      "expected_text": null,
+      "status": "PASSED",
+      "started_ts": "2026-05-04T03:13:39Z",
+      "finished_ts": "2026-05-04T03:13:40Z",
+      "screenshot_path": null,
+      "error_text": null,
+      "result": {
+        "url": "https://carrier-global--nattqa.sandbox.lightning.force.com/lightning/r/nps_Feedback__c/a4Bdz00000041rxEAA/view"
+      }
+    },
+    {
+      "step_index": 2,
+      "step_name": "Open related contact case",
+      "action_type": "goto",
+      "selector": null,
+      "expected_text": null,
+      "status": "PASSED",
+      "started_ts": "2026-05-04T03:13:41Z",
+      "finished_ts": "2026-05-04T03:13:42Z",
+      "screenshot_path": null,
+      "error_text": null,
+      "result": {
+        "url": "https://carrier-global--nattqa.sandbox.lightning.force.com/lightning/r/Case/500dz000007n7qoAAA/view"
+      }
+    }
+  ],
+  "artifacts": {
+    "artifact_root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/ecb9b2fd-0632-4bcc-90d7-a65c124a6d4a",
+    "trace_path": null,
+    "video_path": null,
+    "screenshot_root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/ecb9b2fd-0632-4bcc-90d7-a65c124a6d4a/screenshots"
+  },
+  "record_refs": [
+    {
+      "object_api_name": "nps_Feedback__c",
+      "record_id": "a4Bdz00000041rxEAA",
+      "url": "https://carrier-global--nattqa.sandbox.lightning.force.com/lightning/r/nps_Feedback__c/a4Bdz00000041rxEAA/view"
+    },
+    {
+      "object_api_name": "Case",
+      "record_id": "500dz000007n7qoAAA",
+      "url": "https://carrier-global--nattqa.sandbox.lightning.force.com/lightning/r/Case/500dz000007n7qoAAA/view"
+    }
+  ],
+  "visited_urls": [
+    "https://carrier-global--nattqa.sandbox.file.force.com/secur/contentDoor?startURL=https%3A%2F%2Fcarrier-global--nattqa.sandbox.my.salesforce.com%2Flightning%2Fo%2Fnps_Feedback__c%2Flist&sid=00Ddz000002BY0S%21AQEAQFHxJ81_Pm_y7IZETgBVD2P0M04DF6QRGd8jGLWhrwMay3lkZaVElggxPWLYGe_U6HEpPKaMZ78YFPl7mOBuH7xldMGl&skipRedirect=1&lm=eyJlbmMiOiJBMjU2R0NNIiwiYXVkIjoiMDBEZHowMDAwMDJCWTBTIiwia2lkIjoie1widFwiOlwiMDBEZHowMDAwMDJCWTBTXCIsXCJ2XCI6XCIwMkcxVTAwMDAwMFFNY3ZcIixcImFcIjpcImNvbnRlbnRkb29ydXNlcnRyYW5zaWVudGtleWVuY3J5cHRcIixcInVcIjpcIjAwNTN0MDAwMDA4M3pvbFwifSIsImNyaXQiOlsiaWF0Il0sImlhdCI6MTc3Nzg2NDQxMzAzMCwiZXhwIjowfQ%3D%3D..43UyjvR2k2raiD0e.B8uxPs1QJbwbGFbornK2XQ%3D%3D.sFMGP_SDFs2Tc8-XDjH5-A%3D%3D",
+    "https://carrier-global--nattqa.sandbox.lightning.force.com/lightning/r/nps_Feedback__c/a4Bdz00000041rxEAA/view",
+    "https://carrier-global--nattqa.sandbox.lightning.force.com/lightning/r/nps_Feedback__c/a4Bdz00000041rxEAA/view",
+    "https://carrier-global--nattqa.sandbox.lightning.force.com/lightning/r/Case/500dz000007n7qoAAA/view",
+    "https://carrier-global--nattqa.sandbox.lightning.force.com/lightning/r/Case/500dz000007n7qoAAA/view"
+  ]
+}

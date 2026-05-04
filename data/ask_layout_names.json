@@ -1,0 +1,757 @@
+{
+  "question": "give me the names of layouts on account",
+  "intent": "list_type_on_object",
+  "routing_family": "generic",
+  "handler": "GenericMetaHandler",
+  "resolved": {
+    "object_name": "Account",
+    "field_name": null,
+    "full_field_name": null,
+    "metadata_type": "Layout",
+    "metadata_folder": "layouts",
+    "endpoint": null,
+    "token": "Account",
+    "approval_process_name": null,
+    "approval_process_full_name": null,
+    "confidence": 0.85
+  },
+  "answer_lines": [
+    "Layout on Account: 86",
+    "- Account-Account Layout",
+    "- Account-CONTAINER Authorized Service Provider",
+    "- Account-CONTAINER Customer %28Sales%29",
+    "- Account-CONTAINER Customer %28Service%29",
+    "- Account-CONTAINER Repair Co%2FTerminal",
+    "- Account-CTBR Competitor %28All Users%29",
+    "- Account-CTBR Customer %28Edit%29",
+    "- Account-CTBR Customer %28Read%29",
+    "- Account-CTBR Customer %28With CPQ%29",
+    "- Account-CTBR Dealer %28Edit All%29",
+    "- Account-CTBR Dealer %28Edit%29",
+    "- Account-CTBR Dealer %28Read Only%29",
+    "- Account-CTBR Dealer Community %28With CPQ%29",
+    "- Account-CTM Competitor %28All Users%29",
+    "- Account-CTM Customer %28Edit%29",
+    "- Account-CTM Customer %28Read%29",
+    "- Account-CTM Customer %28With CPQ%29",
+    "- Account-CTM Dealer %28Edit All%29",
+    "- Account-CTM Dealer %28Edit%29",
+    "- Account-CTM Dealer %28Read Only%29",
+    "- Account-CTM Dealer Community %28With CPQ%29",
+    "- Account-CTM Dealer Community %28Without CPQ%29",
+    "- Account-NAC Account Read Status Layout",
+    "- Account-NAC Service Store Page Layout",
+    "- Account-NATT Competitor %28All Users%29",
+    "- Account-NATT Dealer %28Account Super User%29",
+    "- Account-NATT Dealer %28Dealer Master User%29",
+    "- Account-NATT Dealer %28Field Staff %26 Read Only%29",
+    "- Account-NATT Dealer Community - With CPQ",
+    "- Account-NATT Dealer Community - Without CPQ",
+    "- Account-NATT Dealer Community",
+    "- Account-NATT Dealer Group - CPQ Sharing",
+    "- Account-NATT Direct Sale %26 Internal %28All Non DMU%29",
+    "- Account-NATT Direct Sale %26 Internal %28Dealer Master User%29",
+    "- Account-NATT End User %28Dealer Master %26 Super User%29",
+    "- Account-NATT End User %28Field Staff %26 Read Only%29",
+    "- Account-NATT End User Community - With CPQ",
+    "- Account-NATT End User Community - Without CPQ",
+    "- Account-NATT End User Community",
+    "- Account-NATT Ownership Group %28Dealer Master User%29",
+    "- Account-SBQQ__CPQ Account Layout",
+    "- Account-UCP ASP Layout",
+    "- BuyerAccount-Buyer Account Layout",
+    "- Contact-CTBR Competitor Contact Layout",
+    "- Contact-CTBR Customer Contact Layout",
+    "- Contact-CTBR Dealer Contact Layout",
+    "- Contact-CTM Competitor Contact Layout",
+    "- Contact-CTM Customer Contact Layout",
+    "- Contact-CTM Dealer Contact Layout",
+    "- Contact-Contact Layout",
+    "- Contact-NAC Contact Page Layout",
+    "- Contact-NATT Competitor Contact Layout",
+    "- Contact-NATT Dealer Contact Layout",
+    "- Contact-NATT Direct Sell%2FInternal Account Contact Layout",
+    "- Contact-NATT End User Contact Layout",
+    "- Contact-NATT Inactive Contact Layout",
+    "- Ctbr_Account_Address_Junction__c-Ctbr Account Address Junction Layout",
+    "- EmpUserProvisioningProcess-Employee User Provisioning Process Layout",
+    "- NATT_Address__c-CONTAINER Address Layout",
+    "- NATT_Address__c-CTBR Address Layout",
+    "- NATT_Address__c-CTM Address Layout",
+    "- NATT_Address__c-NATT Address Layout",
+    "- Opportunity-CTM Opportunity Units Layout",
+    "- Opportunity-NATT Direct Sales",
+    "- Opportunity-NATT Opportunity Parts Layout",
+    "- Opportunity-NATT Opportunity Units Layout Community",
+    "- Opportunity-NATT Opportunity Units Layout",
+    "- Opportunity-NATT eSolutions Carrier User",
+    "- Opportunity-NATT eSolutions Community User",
+    "- Opportunity-SBQQ__CPQ Opportunity Layout",
+    "- Order-CTM Units Order Community Layout",
+    "- Order-NATT Units Order Community Layout",
+    "- Order-NATT Units Order Layout",
+    "- Order-SBQQ__CPQ Order Layout",
+    "- OrderItem-NATT Admin Order Product Layout",
+    "- OrderItem-NATT Order Product Layout Community",
+    "- OrderItem-NATT Order Product Layout",
+    "- OrderItem-SBQQ__CPQ Order Product Layout",
+    "- SBQQ__Quote__c-CONTAINER Genset Quote Layout",
+    "- SBQQ__Quote__c-CONTAINER NT Quote Layout",
+    "- SBQQ__Quote__c-CONTAINER Quote Layout",
+    "- SBQQ__Quote__c-CTM Units Quote Layout",
+    "- SBQQ__Quote__c-NATT Direct Sales",
+    "- SBQQ__Quote__c-NATT Units Amendment Quote Layout",
+    "- SBQQ__Quote__c-NATT Units Quote Layout",
+    "- SBQQ__Quote__c-SBQQ__Quote Layout"
+  ],
+  "evidence": [
+    {
+      "path": "force-app/main/default/layouts/Account-Account Layout.layout-meta.xml",
+      "line": null,
+      "snippet": "Account-Account Layout"
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CONTAINER Authorized Service Provider.layout-meta.xml",
+      "line": null,
+      "snippet": "Account-CONTAINER Authorized Service Provider"
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CONTAINER Customer %28Sales%29.layout-meta.xml",
+      "line": null,
+      "snippet": "Account-CONTAINER Customer %28Sales%29"
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CONTAINER Customer %28Service%29.layout-meta.xml",
+      "line": null,
+      "snippet": "Account-CONTAINER Customer %28Service%29"
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CONTAINER Repair Co%2FTerminal.layout-meta.xml",
+      "line": null,
+      "snippet": "Account-CONTAINER Repair Co%2FTerminal"
+    }
+  ],
+  "items": [
+    {
+      "path": "force-app/main/default/layouts/Account-Account Layout.layout-meta.xml",
+      "api_name": "Account-Account Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CONTAINER Authorized Service Provider.layout-meta.xml",
+      "api_name": "Account-CONTAINER Authorized Service Provider",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CONTAINER Customer %28Sales%29.layout-meta.xml",
+      "api_name": "Account-CONTAINER Customer %28Sales%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CONTAINER Customer %28Service%29.layout-meta.xml",
+      "api_name": "Account-CONTAINER Customer %28Service%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CONTAINER Repair Co%2FTerminal.layout-meta.xml",
+      "api_name": "Account-CONTAINER Repair Co%2FTerminal",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTBR Competitor %28All Users%29.layout-meta.xml",
+      "api_name": "Account-CTBR Competitor %28All Users%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTBR Customer %28Edit%29.layout-meta.xml",
+      "api_name": "Account-CTBR Customer %28Edit%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTBR Customer %28Read%29.layout-meta.xml",
+      "api_name": "Account-CTBR Customer %28Read%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTBR Customer %28With CPQ%29.layout-meta.xml",
+      "api_name": "Account-CTBR Customer %28With CPQ%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTBR Dealer %28Edit All%29.layout-meta.xml",
+      "api_name": "Account-CTBR Dealer %28Edit All%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTBR Dealer %28Edit%29.layout-meta.xml",
+      "api_name": "Account-CTBR Dealer %28Edit%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTBR Dealer %28Read Only%29.layout-meta.xml",
+      "api_name": "Account-CTBR Dealer %28Read Only%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTBR Dealer Community %28With CPQ%29.layout-meta.xml",
+      "api_name": "Account-CTBR Dealer Community %28With CPQ%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTM Competitor %28All Users%29.layout-meta.xml",
+      "api_name": "Account-CTM Competitor %28All Users%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTM Customer %28Edit%29.layout-meta.xml",
+      "api_name": "Account-CTM Customer %28Edit%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTM Customer %28Read%29.layout-meta.xml",
+      "api_name": "Account-CTM Customer %28Read%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTM Customer %28With CPQ%29.layout-meta.xml",
+      "api_name": "Account-CTM Customer %28With CPQ%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTM Dealer %28Edit All%29.layout-meta.xml",
+      "api_name": "Account-CTM Dealer %28Edit All%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTM Dealer %28Edit%29.layout-meta.xml",
+      "api_name": "Account-CTM Dealer %28Edit%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTM Dealer %28Read Only%29.layout-meta.xml",
+      "api_name": "Account-CTM Dealer %28Read Only%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTM Dealer Community %28With CPQ%29.layout-meta.xml",
+      "api_name": "Account-CTM Dealer Community %28With CPQ%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-CTM Dealer Community %28Without CPQ%29.layout-meta.xml",
+      "api_name": "Account-CTM Dealer Community %28Without CPQ%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NAC Account Read Status Layout.layout-meta.xml",
+      "api_name": "Account-NAC Account Read Status Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NAC Service Store Page Layout.layout-meta.xml",
+      "api_name": "Account-NAC Service Store Page Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT Competitor %28All Users%29.layout-meta.xml",
+      "api_name": "Account-NATT Competitor %28All Users%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT Dealer %28Account Super User%29.layout-meta.xml",
+      "api_name": "Account-NATT Dealer %28Account Super User%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT Dealer %28Dealer Master User%29.layout-meta.xml",
+      "api_name": "Account-NATT Dealer %28Dealer Master User%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT Dealer %28Field Staff %26 Read Only%29.layout-meta.xml",
+      "api_name": "Account-NATT Dealer %28Field Staff %26 Read Only%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT Dealer Community - With CPQ.layout-meta.xml",
+      "api_name": "Account-NATT Dealer Community - With CPQ",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT Dealer Community - Without CPQ.layout-meta.xml",
+      "api_name": "Account-NATT Dealer Community - Without CPQ",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT Dealer Community.layout-meta.xml",
+      "api_name": "Account-NATT Dealer Community",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT Dealer Group - CPQ Sharing.layout-meta.xml",
+      "api_name": "Account-NATT Dealer Group - CPQ Sharing",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT Direct Sale %26 Internal %28All Non DMU%29.layout-meta.xml",
+      "api_name": "Account-NATT Direct Sale %26 Internal %28All Non DMU%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT Direct Sale %26 Internal %28Dealer Master User%29.layout-meta.xml",
+      "api_name": "Account-NATT Direct Sale %26 Internal %28Dealer Master User%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT End User %28Dealer Master %26 Super User%29.layout-meta.xml",
+      "api_name": "Account-NATT End User %28Dealer Master %26 Super User%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT End User %28Field Staff %26 Read Only%29.layout-meta.xml",
+      "api_name": "Account-NATT End User %28Field Staff %26 Read Only%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT End User Community - With CPQ.layout-meta.xml",
+      "api_name": "Account-NATT End User Community - With CPQ",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT End User Community - Without CPQ.layout-meta.xml",
+      "api_name": "Account-NATT End User Community - Without CPQ",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT End User Community.layout-meta.xml",
+      "api_name": "Account-NATT End User Community",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-NATT Ownership Group %28Dealer Master User%29.layout-meta.xml",
+      "api_name": "Account-NATT Ownership Group %28Dealer Master User%29",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-SBQQ__CPQ Account Layout.layout-meta.xml",
+      "api_name": "Account-SBQQ__CPQ Account Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Account-UCP ASP Layout.layout-meta.xml",
+      "api_name": "Account-UCP ASP Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/BuyerAccount-Buyer Account Layout.layout-meta.xml",
+      "api_name": "BuyerAccount-Buyer Account Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-CTBR Competitor Contact Layout.layout-meta.xml",
+      "api_name": "Contact-CTBR Competitor Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-CTBR Customer Contact Layout.layout-meta.xml",
+      "api_name": "Contact-CTBR Customer Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-CTBR Dealer Contact Layout.layout-meta.xml",
+      "api_name": "Contact-CTBR Dealer Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-CTM Competitor Contact Layout.layout-meta.xml",
+      "api_name": "Contact-CTM Competitor Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-CTM Customer Contact Layout.layout-meta.xml",
+      "api_name": "Contact-CTM Customer Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-CTM Dealer Contact Layout.layout-meta.xml",
+      "api_name": "Contact-CTM Dealer Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-Contact Layout.layout-meta.xml",
+      "api_name": "Contact-Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-NAC Contact Page Layout.layout-meta.xml",
+      "api_name": "Contact-NAC Contact Page Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-NATT Competitor Contact Layout.layout-meta.xml",
+      "api_name": "Contact-NATT Competitor Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-NATT Dealer Contact Layout.layout-meta.xml",
+      "api_name": "Contact-NATT Dealer Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-NATT Direct Sell%2FInternal Account Contact Layout.layout-meta.xml",
+      "api_name": "Contact-NATT Direct Sell%2FInternal Account Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-NATT End User Contact Layout.layout-meta.xml",
+      "api_name": "Contact-NATT End User Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Contact-NATT Inactive Contact Layout.layout-meta.xml",
+      "api_name": "Contact-NATT Inactive Contact Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Ctbr_Account_Address_Junction__c-Ctbr Account Address Junction Layout.layout-meta.xml",
+      "api_name": "Ctbr_Account_Address_Junction__c-Ctbr Account Address Junction Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/EmpUserProvisioningProcess-Employee User Provisioning Process Layout.layout-meta.xml",
+      "api_name": "EmpUserProvisioningProcess-Employee User Provisioning Process Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/NATT_Address__c-CONTAINER Address Layout.layout-meta.xml",
+      "api_name": "NATT_Address__c-CONTAINER Address Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/NATT_Address__c-CTBR Address Layout.layout-meta.xml",
+      "api_name": "NATT_Address__c-CTBR Address Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/NATT_Address__c-CTM Address Layout.layout-meta.xml",
+      "api_name": "NATT_Address__c-CTM Address Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/NATT_Address__c-NATT Address Layout.layout-meta.xml",
+      "api_name": "NATT_Address__c-NATT Address Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Opportunity-CTM Opportunity Units Layout.layout-meta.xml",
+      "api_name": "Opportunity-CTM Opportunity Units Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Opportunity-NATT Direct Sales.layout-meta.xml",
+      "api_name": "Opportunity-NATT Direct Sales",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Opportunity-NATT Opportunity Parts Layout.layout-meta.xml",
+      "api_name": "Opportunity-NATT Opportunity Parts Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Opportunity-NATT Opportunity Units Layout Community.layout-meta.xml",
+      "api_name": "Opportunity-NATT Opportunity Units Layout Community",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Opportunity-NATT Opportunity Units Layout.layout-meta.xml",
+      "api_name": "Opportunity-NATT Opportunity Units Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Opportunity-NATT eSolutions Carrier User.layout-meta.xml",
+      "api_name": "Opportunity-NATT eSolutions Carrier User",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Opportunity-NATT eSolutions Community User.layout-meta.xml",
+      "api_name": "Opportunity-NATT eSolutions Community User",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Opportunity-SBQQ__CPQ Opportunity Layout.layout-meta.xml",
+      "api_name": "Opportunity-SBQQ__CPQ Opportunity Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Order-CTM Units Order Community Layout.layout-meta.xml",
+      "api_name": "Order-CTM Units Order Community Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Order-NATT Units Order Community Layout.layout-meta.xml",
+      "api_name": "Order-NATT Units Order Community Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Order-NATT Units Order Layout.layout-meta.xml",
+      "api_name": "Order-NATT Units Order Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/Order-SBQQ__CPQ Order Layout.layout-meta.xml",
+      "api_name": "Order-SBQQ__CPQ Order Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/OrderItem-NATT Admin Order Product Layout.layout-meta.xml",
+      "api_name": "OrderItem-NATT Admin Order Product Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/OrderItem-NATT Order Product Layout Community.layout-meta.xml",
+      "api_name": "OrderItem-NATT Order Product Layout Community",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/OrderItem-NATT Order Product Layout.layout-meta.xml",
+      "api_name": "OrderItem-NATT Order Product Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/OrderItem-SBQQ__CPQ Order Product Layout.layout-meta.xml",
+      "api_name": "OrderItem-SBQQ__CPQ Order Product Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/SBQQ__Quote__c-CONTAINER Genset Quote Layout.layout-meta.xml",
+      "api_name": "SBQQ__Quote__c-CONTAINER Genset Quote Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/SBQQ__Quote__c-CONTAINER NT Quote Layout.layout-meta.xml",
+      "api_name": "SBQQ__Quote__c-CONTAINER NT Quote Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/SBQQ__Quote__c-CONTAINER Quote Layout.layout-meta.xml",
+      "api_name": "SBQQ__Quote__c-CONTAINER Quote Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/SBQQ__Quote__c-CTM Units Quote Layout.layout-meta.xml",
+      "api_name": "SBQQ__Quote__c-CTM Units Quote Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/SBQQ__Quote__c-NATT Direct Sales.layout-meta.xml",
+      "api_name": "SBQQ__Quote__c-NATT Direct Sales",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/SBQQ__Quote__c-NATT Units Amendment Quote Layout.layout-meta.xml",
+      "api_name": "SBQQ__Quote__c-NATT Units Amendment Quote Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/SBQQ__Quote__c-NATT Units Quote Layout.layout-meta.xml",
+      "api_name": "SBQQ__Quote__c-NATT Units Quote Layout",
+      "active": null,
+      "sobject": null
+    },
+    {
+      "path": "force-app/main/default/layouts/SBQQ__Quote__c-SBQQ__Quote Layout.layout-meta.xml",
+      "api_name": "SBQQ__Quote__c-SBQQ__Quote Layout",
+      "active": null,
+      "sobject": null
+    }
+  ],
+  "count": 86,
+  "error": null,
+  "llm_used": false,
+  "llm_model": null,
+  "llm_calls": 0,
+  "llm_mode": "disabled",
+  "llm_mode_requested": "disabled",
+  "llm_mode_used": "disabled",
+  "llm_prompt_tokens_est": null,
+  "llm_latency_ms": null,
+  "ollama_latency_ms": null,
+  "llm_error": null,
+  "ollama_error": null,
+  "evidence_pack_stats": null,
+  "llm_answer": null,
+  "llm_answer_lines": [],
+  "deterministic_answer_lines": [
+    "Layout on Account: 86",
+    "- Account-Account Layout",
+    "- Account-CONTAINER Authorized Service Provider",
+    "- Account-CONTAINER Customer %28Sales%29",
+    "- Account-CONTAINER Customer %28Service%29",
+    "- Account-CONTAINER Repair Co%2FTerminal",
+    "- Account-CTBR Competitor %28All Users%29",
+    "- Account-CTBR Customer %28Edit%29",
+    "- Account-CTBR Customer %28Read%29",
+    "- Account-CTBR Customer %28With CPQ%29",
+    "- Account-CTBR Dealer %28Edit All%29",
+    "- Account-CTBR Dealer %28Edit%29",
+    "- Account-CTBR Dealer %28Read Only%29",
+    "- Account-CTBR Dealer Community %28With CPQ%29",
+    "- Account-CTM Competitor %28All Users%29",
+    "- Account-CTM Customer %28Edit%29",
+    "- Account-CTM Customer %28Read%29",
+    "- Account-CTM Customer %28With CPQ%29",
+    "- Account-CTM Dealer %28Edit All%29",
+    "- Account-CTM Dealer %28Edit%29",
+    "- Account-CTM Dealer %28Read Only%29",
+    "- Account-CTM Dealer Community %28With CPQ%29",
+    "- Account-CTM Dealer Community %28Without CPQ%29",
+    "- Account-NAC Account Read Status Layout",
+    "- Account-NAC Service Store Page Layout",
+    "- Account-NATT Competitor %28All Users%29",
+    "- Account-NATT Dealer %28Account Super User%29",
+    "- Account-NATT Dealer %28Dealer Master User%29",
+    "- Account-NATT Dealer %28Field Staff %26 Read Only%29",
+    "- Account-NATT Dealer Community - With CPQ",
+    "- Account-NATT Dealer Community - Without CPQ",
+    "- Account-NATT Dealer Community",
+    "- Account-NATT Dealer Group - CPQ Sharing",
+    "- Account-NATT Direct Sale %26 Internal %28All Non DMU%29",
+    "- Account-NATT Direct Sale %26 Internal %28Dealer Master User%29",
+    "- Account-NATT End User %28Dealer Master %26 Super User%29",
+    "- Account-NATT End User %28Field Staff %26 Read Only%29",
+    "- Account-NATT End User Community - With CPQ",
+    "- Account-NATT End User Community - Without CPQ",
+    "- Account-NATT End User Community",
+    "- Account-NATT Ownership Group %28Dealer Master User%29",
+    "- Account-SBQQ__CPQ Account Layout",
+    "- Account-UCP ASP Layout",
+    "- BuyerAccount-Buyer Account Layout",
+    "- Contact-CTBR Competitor Contact Layout",
+    "- Contact-CTBR Customer Contact Layout",
+    "- Contact-CTBR Dealer Contact Layout",
+    "- Contact-CTM Competitor Contact Layout",
+    "- Contact-CTM Customer Contact Layout",
+    "- Contact-CTM Dealer Contact Layout",
+    "- Contact-Contact Layout",
+    "- Contact-NAC Contact Page Layout",
+    "- Contact-NATT Competitor Contact Layout",
+    "- Contact-NATT Dealer Contact Layout",
+    "- Contact-NATT Direct Sell%2FInternal Account Contact Layout",
+    "- Contact-NATT End User Contact Layout",
+    "- Contact-NATT Inactive Contact Layout",
+    "- Ctbr_Account_Address_Junction__c-Ctbr Account Address Junction Layout",
+    "- EmpUserProvisioningProcess-Employee User Provisioning Process Layout",
+    "- NATT_Address__c-CONTAINER Address Layout",
+    "- NATT_Address__c-CTBR Address Layout",
+    "- NATT_Address__c-CTM Address Layout",
+    "- NATT_Address__c-NATT Address Layout",
+    "- Opportunity-CTM Opportunity Units Layout",
+    "- Opportunity-NATT Direct Sales",
+    "- Opportunity-NATT Opportunity Parts Layout",
+    "- Opportunity-NATT Opportunity Units Layout Community",
+    "- Opportunity-NATT Opportunity Units Layout",
+    "- Opportunity-NATT eSolutions Carrier User",
+    "- Opportunity-NATT eSolutions Community User",
+    "- Opportunity-SBQQ__CPQ Opportunity Layout",
+    "- Order-CTM Units Order Community Layout",
+    "- Order-NATT Units Order Community Layout",
+    "- Order-NATT Units Order Layout",
+    "- Order-SBQQ__CPQ Order Layout",
+    "- OrderItem-NATT Admin Order Product Layout",
+    "- OrderItem-NATT Order Product Layout Community",
+    "- OrderItem-NATT Order Product Layout",
+    "- OrderItem-SBQQ__CPQ Order Product Layout",
+    "- SBQQ__Quote__c-CONTAINER Genset Quote Layout",
+    "- SBQQ__Quote__c-CONTAINER NT Quote Layout",
+    "- SBQQ__Quote__c-CONTAINER Quote Layout",
+    "- SBQQ__Quote__c-CTM Units Quote Layout",
+    "- SBQQ__Quote__c-NATT Direct Sales",
+    "- SBQQ__Quote__c-NATT Units Amendment Quote Layout",
+    "- SBQQ__Quote__c-NATT Units Quote Layout",
+    "- SBQQ__Quote__c-SBQQ__Quote Layout"
+  ]
+}

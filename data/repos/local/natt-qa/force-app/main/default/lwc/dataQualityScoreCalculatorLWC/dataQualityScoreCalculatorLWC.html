@@ -1,0 +1,44 @@
+<template>
+    <template lwc:if={isSupportedObject}>
+    <lightning-card title="Data Quality Score" icon-name="custom:custom5">
+        <lightning-button-icon icon-name="action:refresh" variant="border-filled" alternative-text="Refresh"
+            slot="actions" onclick={handleRefresh}>
+        </lightning-button-icon>
+        <template lwc:if={booLoading}>
+            <lightning-spinner alternative-text="Loading" variant="brand"></lightning-spinner>
+        </template>
+        <template lwc:else>
+            <template lwc:if={hideScore}>
+                <div class="slds-align_absolute-center" style="height:5rem"></div>
+            </template>
+            <template lwc:else>
+                <!-- Gauge Chart and Description Section -->
+                <div class="slds-grid slds-wrap slds-gutters">
+                    <!-- Gauge Chart Column -->
+                    <div class="slds-col slds-size_6-of-12">
+                        <div class="slds-align_absolute-center slds-text-title_bold">50</div>
+                        <div class="slds-align_absolute-center" style="height:10rem;">
+                            <div class="gauge">
+                                <div class="gauge__body">
+                                    <div class="gauge__fill"></div>
+                                    <div class="gauge__cover"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slds-grid slds-grid_align-spread">
+                            <div class="slds-text-title_bold" style="padding-left: 20%;">0</div>
+                            <div class="slds-text-title_bold" style="padding-right: 19%;">100</div>
+                        </div>
+                    </div>
+                    <!-- Data Quality Description Column -->
+                    <div class="slds-col slds-size_6-of-12">
+                        <div class="slds-box slds-box_x-small slds-m-around_medium">
+                            <span class="slds-text-title_bold"><u>Data Quality Description:</u> <br/> {responseData.intTotalResponsesCount}</span>
+                        </div>
+                    </div>
+                </div>
+            </template>
+        </template>
+    </lightning-card>
+    </template>
+</template>

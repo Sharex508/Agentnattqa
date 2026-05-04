@@ -1,0 +1,62 @@
+{
+  "question": "explain approval process Case.CONTAINER_Service_Case_Approval_Process",
+  "intent": "explain_component",
+  "routing_family": "explain_component",
+  "handler": "explain_component",
+  "resolved": {
+    "object_name": "Case",
+    "field_name": null,
+    "full_field_name": null,
+    "metadata_type": "ApprovalProcess",
+    "metadata_folder": "approvalProcesses",
+    "endpoint": null,
+    "token": "Case",
+    "approval_process_name": "CONTAINER_Service_Case_Approval_Process",
+    "approval_process_full_name": "Case.CONTAINER_Service_Case_Approval_Process",
+    "confidence": 0.92
+  },
+  "answer_lines": [
+    "Approval Process: Case.CONTAINER_Service_Case_Approval_Process (Case)",
+    "Found at: force-app/main/default/approvalProcesses/Case.CONTAINER_Service_Case_Approval_Process.approvalProcess-meta.xml",
+    "Active: true",
+    "Indexed references in file: 16"
+  ],
+  "evidence": [
+    {
+      "path": "force-app/main/default/approvalProcesses/Case.CONTAINER_Service_Case_Approval_Process.approvalProcess-meta.xml",
+      "line_no": null,
+      "snippet": "Case.CONTAINER_Service_Case_Approval_Process",
+      "confidence": 1.0
+    }
+  ],
+  "items": [
+    {
+      "name": "Case.CONTAINER_Service_Case_Approval_Process",
+      "object_name": "Case",
+      "active": 1,
+      "path": "force-app/main/default/approvalProcesses/Case.CONTAINER_Service_Case_Approval_Process.approvalProcess-meta.xml"
+    }
+  ],
+  "count": 1,
+  "error": null,
+  "llm_used": false,
+  "llm_model": null,
+  "llm_calls": 0,
+  "llm_mode": "disabled",
+  "llm_mode_requested": "disabled",
+  "llm_mode_used": "disabled",
+  "llm_prompt_tokens_est": null,
+  "llm_latency_ms": null,
+  "ollama_latency_ms": null,
+  "llm_error": null,
+  "ollama_error": null,
+  "evidence_pack_stats": null,
+  "llm_answer": null,
+  "llm_answer_lines": [],
+  "deterministic_answer_lines": [
+    "Approval Process: Case.CONTAINER_Service_Case_Approval_Process (Case)",
+    "Found at: force-app/main/default/approvalProcesses/Case.CONTAINER_Service_Case_Approval_Process.approvalProcess-meta.xml",
+    "Active: true",
+    "Indexed references in file: 16"
+  ]
+}

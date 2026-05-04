@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>UPRR_Inspection_Mandatory_Fields</fullName>
+    <active>true</active>
+    <description>UPRR Inspection Mandatory Fields</description>
+    <errorConditionFormula>AND(
+    $RecordType.DeveloperName = &quot;NATT_Service_Engineering_Field_Service&quot;,
+    ISPICKVAL(Type, &quot;Inspection Record&quot;),
+    OR(
+        ISBLANK(NATT_Serial_Number__c),
+        ISBLANK(NATT_Fail_Date__c),
+        ISBLANK(NATT_Engine_Hours__c),
+        ISBLANK(Trailer_Asset_ID__c),
+        ISBLANK(Technician_ID__c)
+    )
+)</errorConditionFormula>
+    <errorMessage>Please enter values in Serial Number, Inspection Date, Engine Hours, Trailer/Asset ID, Technician ID fields</errorMessage>
+</ValidationRule>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExternalClientApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>maheswara.saddala@carrier.com</contactEmail>
+    <distributionState>Packaged</distributionState>
+    <isProtected>false</isProtected>
+    <label>Container License Portal Connected App</label>
+    <orgScopedExternalApp>00Ddz000002BcVR:Container_License_Portal_Connected_App</orgScopedExternalApp>
+</ExternalClientApplication>

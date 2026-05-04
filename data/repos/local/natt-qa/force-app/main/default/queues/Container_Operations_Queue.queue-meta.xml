@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>To be used by the Container executives for case assignment</description>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <email>jennifer.denman@carrier.com</email>
+    <name>Container Operations Queue</name>
+    <queueMembers>
+        <users>
+            <user>andrea.burns@carrier.com</user>
+            <user>ashley.slate@carrier.com</user>
+            <user>christine.smith@carrier.com</user>
+            <user>ginny.wehunt@carrier.com.corp</user>
+            <user>phillip.perry@carrier.com.corp</user>
+            <user>renee.knaub@carrier.wod.com</user>
+            <user>tiffany.stapleton@carrier.com.corp</user>
+            <user>tonya.dantin@carrier.com.corp</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

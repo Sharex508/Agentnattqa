@@ -1,0 +1,34 @@
+{
+  "run_id": "f37de3bf-09c5-4bdf-81d2-a314f5d9729e",
+  "feature_id": "d497ab72-525b-4412-a7f3-8db923308339",
+  "feature_name": "NPS",
+  "target_org_alias": null,
+  "started_ts": "2026-05-04T02:44:50Z",
+  "status": "FAILED",
+  "error": "Page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL\nCall log:\n  - navigating to \"/lightning/o/nps_Feedback__c/list\", waiting until \"domcontentloaded\"\n",
+  "finished_ts": "2026-05-04T02:44:52Z",
+  "current_url": "about:blank",
+  "step_results": [
+    {
+      "step_index": 0,
+      "step_name": "Open response list",
+      "action_type": "goto",
+      "selector": null,
+      "expected_text": null,
+      "status": "FAILED",
+      "started_ts": "2026-05-04T02:44:52Z",
+      "finished_ts": "2026-05-04T02:44:52Z",
+      "screenshot_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/d497ab72-525b-4412-a7f3-8db923308339/runs/f37de3bf-09c5-4bdf-81d2-a314f5d9729e/screenshots/01-Open-response-list.png",
+      "error_text": "Page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL\nCall log:\n  - navigating to \"/lightning/o/nps_Feedback__c/list\", waiting until \"domcontentloaded\"\n",
+      "result": null
+    }
+  ],
+  "artifacts": {
+    "artifact_root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/d497ab72-525b-4412-a7f3-8db923308339/runs/f37de3bf-09c5-4bdf-81d2-a314f5d9729e",
+    "trace_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/d497ab72-525b-4412-a7f3-8db923308339/runs/f37de3bf-09c5-4bdf-81d2-a314f5d9729e/trace/f37de3bf-09c5-4bdf-81d2-a314f5d9729e.zip",
+    "video_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/d497ab72-525b-4412-a7f3-8db923308339/runs/f37de3bf-09c5-4bdf-81d2-a314f5d9729e/video/page@bb00b11e0f19e3794949aec6743d5c40.webm",
+    "screenshot_root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/d497ab72-525b-4412-a7f3-8db923308339/runs/f37de3bf-09c5-4bdf-81d2-a314f5d9729e/screenshots"
+  },
+  "record_refs": [],
+  "visited_urls": []
+}

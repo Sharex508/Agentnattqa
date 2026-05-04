@@ -1,0 +1,130 @@
+{
+  "active_repo_path": null,
+  "backend_instance": "F4N0WY2JLH",
+  "backend_reachable": true,
+  "branch": "main",
+  "clone_url": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/carrierhvac-asia-natt-sfdx-9c591a9387a6",
+  "created_ts": "2026-04-21T09:37:01Z",
+  "current_step": "clone_repo",
+  "health_url": null,
+  "logs": [
+    {
+      "message": "Backend Workspace Ready: Validating the current backend workspace.",
+      "ts": "2026-04-21T09:37:01Z"
+    },
+    {
+      "message": "Backend Workspace Ready: The backend workspace is already running and ready.",
+      "ts": "2026-04-21T09:37:01Z"
+    },
+    {
+      "message": "Install Dependencies: Installing backend dependencies from requirements.txt.",
+      "ts": "2026-04-21T09:37:01Z"
+    },
+    {
+      "message": "Install Dependencies: Backend dependencies are installed.",
+      "ts": "2026-04-21T09:37:02Z"
+    },
+    {
+      "message": "Repository Access: Validating repository access.",
+      "ts": "2026-04-21T09:37:02Z"
+    },
+    {
+      "message": "Repository Access: Local source path found: /Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/carrierhvac-asia-natt-sfdx-9c591a9387a6",
+      "ts": "2026-04-21T09:37:02Z"
+    },
+    {
+      "message": "Clone Salesforce Repo: Cloning or refreshing the Salesforce metadata repository.",
+      "ts": "2026-04-21T09:37:02Z"
+    },
+    {
+      "message": "Clone Salesforce Repo: 34 values for 35 columns",
+      "ts": "2026-04-21T09:37:02Z"
+    }
+  ],
+  "message": "34 values for 35 columns",
+  "missing_inputs": [],
+  "name": "NATT QA",
+  "next_actions": [
+    "Review the failed step details and rerun setup after fixing the issue."
+  ],
+  "ngrok_public_url": null,
+  "project_namespace": "natt-qa",
+  "provider": "local",
+  "requires_user_input": false,
+  "run_exists": true,
+  "run_id": "2250d627-b50b-4d90-9cd1-c994acfd4bc3",
+  "start_ngrok": true,
+  "status": "FAILED",
+  "steps": [
+    {
+      "details": {
+        "root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai"
+      },
+      "finished_ts": "2026-04-21T09:37:01Z",
+      "key": "backend_ready",
+      "label": "Backend Workspace Ready",
+      "message": "The backend workspace is already running and ready.",
+      "started_ts": "2026-04-21T09:37:01Z",
+      "status": "SUCCEEDED",
+      "updated_ts": "2026-04-21T09:37:01Z"
+    },
+    {
+      "details": {
+        "command": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/.venv/bin/python -m pip install -r /Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/requirements.txt"
+      },
+      "finished_ts": "2026-04-21T09:37:02Z",
+      "key": "dependencies",
+      "label": "Install Dependencies",
+      "message": "Backend dependencies are installed.",
+      "started_ts": "2026-04-21T09:37:01Z",
+      "status": "SUCCEEDED",
+      "updated_ts": "2026-04-21T09:37:02Z"
+    },
+    {
+      "details": {
+        "auth_mode": "local_path"
+      },
+      "finished_ts": "2026-04-21T09:37:02Z",
+      "key": "repo_access",
+      "label": "Repository Access",
+      "message": "Local source path found: /Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/carrierhvac-asia-natt-sfdx-9c591a9387a6",
+      "started_ts": "2026-04-21T09:37:02Z",
+      "status": "SUCCEEDED",
+      "updated_ts": "2026-04-21T09:37:02Z"
+    },
+    {
+      "finished_ts": "2026-04-21T09:37:02Z",
+      "key": "clone_repo",
+      "label": "Clone Salesforce Repo",
+      "message": "34 values for 35 columns",
+      "started_ts": "2026-04-21T09:37:02Z",
+      "status": "FAILED",
+      "updated_ts": "2026-04-21T09:37:02Z"
+    },
+    {
+      "key": "build_index",
+      "label": "Build Indexes",
+      "message": "Waiting to build the metadata intelligence index.",
+      "status": "PENDING"
+    },
+    {
+      "key": "build_graph",
+      "label": "Build Dependency Graph",
+      "message": "Waiting to build the dependency graph.",
+      "status": "PENDING"
+    },
+    {
+      "key": "api_health",
+      "label": "API Health Check",
+      "message": "Waiting to validate the running API server.",
+      "status": "PENDING"
+    },
+    {
+      "key": "ngrok",
+      "label": "Start ngrok",
+      "message": "Waiting to start or reuse the public ngrok tunnel.",
+      "status": "PENDING"
+    }
+  ],
+  "updated_ts": "2026-04-21T09:37:02Z"
+}

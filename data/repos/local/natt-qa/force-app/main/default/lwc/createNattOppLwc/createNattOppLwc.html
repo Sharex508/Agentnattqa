@@ -1,0 +1,355 @@
+<template>
+  <template if:true={hasAccess}>
+
+    <!-- ===================== SCREEN 1 ===================== -->
+    <section class={step1Class}>
+
+      <div class="slds-p-around_medium">
+
+        <lightning-record-edit-form object-api-name="Opportunity">
+
+          <div class="slds-grid slds-wrap slds-gutters">
+
+            <!-- Column 1 -->
+            <div class="slds-col slds-size_1-of-2">
+              <lightning-input-field field-name="Name" data-field="Name" required onchange={handleInputChange}>
+              </lightning-input-field>
+
+              <lightning-input-field field-name="StageName" data-field="StageName" value="Prospecting"
+                onchange={handleInputChange}></lightning-input-field>
+
+              <lightning-input-field field-name="NATT_End_Customer__c" data-field="NATT_End_Customer__c"
+                onchange={handleEndCustomerChange}></lightning-input-field>
+
+              <lightning-input-field field-name="CloseDate" data-field="CloseDate" required
+                onchange={handleInputChange}></lightning-input-field>
+
+              <lightning-input-field class="inputStock" field-name="NATT_Stock__c" data-field="NATT_Stock__c"
+                onchange={handleInputChange}></lightning-input-field>
+
+              <lightning-input-field field-name="Expected_Revenue__c" data-field="Expected_Revenue__c"
+                onchange={handleInputChange}></lightning-input-field>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="slds-col slds-size_1-of-2">
+              <lightning-input-field field-name="AccountId" data-field="AccountId" onchange={handleAccountChange}>
+              </lightning-input-field>
+
+              <lightning-input-field field-name="OwnerId" data-field="OwnerId" onchange={handleInputChange}>
+              </lightning-input-field>
+
+              <lightning-combobox label="Billing Address" value={billingAddress} options={billToAddressOptions}
+                onchange={handleBillingChange} required disabled={isNotCTM} data-field="NATT_Billing_Address__c">
+              </lightning-combobox>
+              <template if:true={selectedBillingAddressDisplay}>
+                <div class="slds-form-element__help slds-m-top_xx-small slds-m-left_small">
+
+                  <div class="slds-text-title_caps slds-m-bottom_xx-small">
+                    Selected Billing Address:
+                  </div>
+
+                  <div class="slds-text-body_small">
+                    {selectedBillingAddressDisplay}
+                  </div>
+
+                </div>
+              </template>
+
+              <lightning-combobox label="Shipping Address" value={shippingAddress} options={unitShipToAddressOptions}
+                onchange={handleShippingChange} required data-field="NATT_Shipping_Address__c">
+              </lightning-combobox>
+              <template if:true={selectedShippingAddressDisplay}>
+                <div class="slds-form-element__help slds-m-top_xx-small slds-m-left_small">
+
+                  <div class="slds-text-title_caps slds-m-bottom_xx-small">
+                    Selected Shipping Address:
+                  </div>
+
+                  <div class="slds-text-body_small">
+                    {selectedShippingAddressDisplay}
+                  </div>
+
+                </div>
+              </template>
+
+              <lightning-input-field field-name="Product__c" data-field="Product__c" onchange={handleInputChange}>
+              </lightning-input-field>
+
+              <lightning-input-field field-name="Total_Quantity__c" data-field="Total_Quantity__c"
+                onchange={handleInputChange}></lightning-input-field>
+            </div>
+            <template if:true={isNattUnitORDirectSales}>
+              <div class="slds-col slds-size_1-of-1 slds-text-align_right slds-m-top_medium">
+                <lightning-button label="Next" variant="brand" onclick={handleNextFromStep1} disabled={isLoading}>
+                </lightning-button>
+              </div>
+            </template>
+            <template if:false={isNattUnitORDirectSales}>
+              <lightning-button class="slds-m-top_medium" label="Create Opportunity" variant="brand"
+                onclick={HandleCreateOpp}>
+              </lightning-button>
+            </template>
+
+
+          </div>
+        </lightning-record-edit-form>
+
+        <template if:true={isLoading}>
+          <lightning-spinner alternative-text="Loading"></lightning-spinner>
+        </template>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================== SCREEN 2 ===================== -->
+    <section class={step2Class}>
+      <div class="slds-p-around_medium full-width-container">
+
+        <!-- Title -->
+        <div class="slds-text-align_center slds-m-bottom_medium">
+          <h2 class="slds-text-heading_medium">Add Products</h2>
+          <p class="slds-text-body_small">
+            Price Book: <strong>NATT Units Price Book</strong>
+          </p>
+        </div>
+
+        <!-- Search -->
+        <div class="slds-grid slds-gutters slds-m-bottom_small">
+          <div class="slds-col slds-size_11-of-12">
+            <lightning-input type="search" placeholder="Search Products..." value={searchKey}
+              onchange={handleSearchChange}>
+            </lightning-input>
+          </div>
+
+        </div>
+
+        <!-- Max limit error -->
+        <template if:true={showMaxLimitError}>
+          <div class="slds-text-color_error slds-m-bottom_small">
+            You can select only one product at a time.
+          </div>
+        </template>
+
+        <!-- Datatable -->
+
+        <!-- Datatable container with vertical + horizontal scroll -->
+        <div class="datatable-container">
+
+          <div class="slds-scrollable_x">
+            <div class="datatable-inner">
+              <lightning-datatable key-field="pricebookEntryId" data={filteredProducts} columns={columns}
+                selected-rows={selectedPbeIds} onrowselection={handleRowSelection}>
+              </lightning-datatable>
+            </div>
+          </div>
+
+        </div>
+
+
+
+
+        <!-- Footer -->
+        <div class="slds-m-top_medium slds-grid slds-grid_align-end slds-gutters">
+          <lightning-button label="Back" onclick={handleBackToStep1}></lightning-button>
+          <lightning-button class="slds-m-left_small" variant="brand" label="Next" onclick={handleNextToStep3}
+            disabled={isStep2NextDisabled}>
+          </lightning-button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== SCREEN 3 ===================== -->
+    <section class={step3Class}>
+      <!--<lightning-card title="Edit Selected Products">-->
+      <div class="slds-text-align_center slds-m-bottom_medium">
+        <h2 class="slds-text-heading_medium">Edit Selected Products</h2>
+
+      </div>
+      <div class="slds-p-around_medium">
+
+        <div class="screen3-table-scroll slds-scrollable_x">
+          <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+            <thead>
+              <tr class="slds-line-height_reset">
+                <th scope="col" style="width:40px;"></th>
+                <th scope="col">
+                  <div class="slds-truncate"><span class="req">*</span>Product</div>
+                </th>
+                <th scope="col" style="width:220px;">
+                  <div class="slds-truncate"><span class="req">*</span>Sales Price</div>
+                </th>
+                <th scope="col" style="width:220px;">
+                  <div class="slds-truncate"><span class="req">*</span>Quantity</div>
+                </th>
+                <th scope="col" style="width:60px;"></th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <template for:each={selectedProductsForQty} for:item="row" for:index="idx">
+                <tr key={row.pricebookEntryId}>
+                  <td>{row.rowNo}</td>
+
+                  <td>
+                    <div class="slds-truncate">
+                      <a href="javascript:void(0)">{row.productName}</a>
+                    </div>
+                  </td>
+
+                  <td>
+                    <lightning-input type="number" variant="label-hidden" value={row.salesPrice}
+                      data-id={row.pricebookEntryId} data-field="salesPrice" required min="0.01" step="0.01"
+                      message-when-value-missing="Sales Price is required"
+                      message-when-range-underflow="Sales Price cannot be negative" onchange={handleRowInputChange}>
+                    </lightning-input>
+                  </td>
+
+                  <td>
+                    <lightning-input type="number" variant="label-hidden" value={row.quantity}
+                      data-id={row.pricebookEntryId} data-field="quantity" required min="1" step="1"
+                      message-when-value-missing="Quantity is required"
+                      message-when-range-underflow="Quantity must be greater than 0" onchange={handleRowInputChange}>
+                    </lightning-input>
+                  </td>
+
+                  <td class="slds-text-align_center">
+                    <lightning-button-icon icon-name="utility:delete" alternative-text="Remove" title="Remove"
+                      data-id={row.pricebookEntryId} onclick={handleRemoveRow}>
+                    </lightning-button-icon>
+                  </td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </div>
+
+
+
+
+        <div class="slds-m-top_medium slds-grid slds-grid_align-end slds-gutters">
+          <div class="slds-col">
+            <lightning-button label="Back" onclick={handleBackToStep2}></lightning-button>
+          </div>
+
+          <div class="slds-col">
+            <lightning-button variant="brand" label="Next" onclick={handleNextToStep4} disabled={isStep3NextDisabled}
+              class={step3NextButtonClass}>
+            </lightning-button>
+          </div>
+        </div>
+
+
+
+
+        <template if:true={isLoading}>
+          <lightning-spinner alternative-text="Creating"></lightning-spinner>
+        </template>
+
+      </div>
+      <!-- </lightning-card> -->
+    </section>
+    <!-- ===================== SCREEN 4 ===================== -->
+    <section class={step4Class}>
+      <div class="slds-p-around_medium full-width-container">
+
+        <div class="slds-text-align_center slds-m-bottom_medium">
+          <h2 class="slds-text-heading_medium">
+            Requested Ship Dates
+          </h2>
+        </div>
+
+        <!-- Error message -->
+        <template if:true={screen4Error}>
+          <div class="slds-text-color_error slds-m-bottom_small">
+            {screen4Error}
+          </div>
+        </template>
+
+        <!-- Table -->
+        <div class="screen4-table-scroll slds-scrollable_x">
+          <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+            <thead>
+              <tr class="slds-line-height_reset">
+                <th scope="col" style="width:40px;"></th>
+
+                <th scope="col" style="width:220px;">
+                  <div class="slds-truncate">
+                    <span class="req">*</span> Requested Ship Date
+                  </div>
+                </th>
+
+                <th scope="col" style="width:220px;">
+                  <div class="slds-truncate">
+                    <span class="req">*</span> Requested Quantity
+                  </div>
+                </th>
+
+                <th scope="col" style="width:220px;">
+                  <div class="slds-truncate">
+                    Currency
+                  </div>
+                </th>
+
+                <th scope="col" style="width:60px;"></th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <template for:each={requestedShipDates} for:item="row" for:index="idx">
+                <tr key={row.rowKey}>
+                  <td>{row.rowNo}</td>
+
+                  <td>
+                    <lightning-input type="date" variant="label-hidden" required data-index={idx}
+                      data-field="requestedShipDate" value={row.requestedShipDate}
+                      onchange={handleRequestedShipRowChange}>
+                    </lightning-input>
+                  </td>
+
+                  <td>
+                    <lightning-input type="number" variant="label-hidden" min="1" step="1" required data-index={idx}
+                      data-field="requestedQuantity" value={row.requestedQuantity}
+                      onchange={handleRequestedShipRowChange}>
+                    </lightning-input>
+                  </td>
+
+                  <td>
+                    <span class="slds-text-body_regular">{row.currencyLabel}</span>
+                  </td>
+
+                  <td class="slds-text-align_center">
+                    <lightning-button-icon icon-name="utility:delete" alternative-text="Remove" title="Remove"
+                      data-index={idx} onclick={handleRemoveRequestedShipRow}>
+                    </lightning-button-icon>
+                  </td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Add new row -->
+        <div class="slds-m-top_medium">
+          <lightning-button icon-name="utility:add" label="Add New Requested Date" onclick={handleAddRequestedShipRow}>
+          </lightning-button>
+        </div>
+
+        <!-- Footer -->
+
+        <div class="slds-m-top_large slds-grid slds-grid_align-end">
+          <lightning-button label="Back" onclick={handleBackToStep3}>
+          </lightning-button>
+
+          <lightning-button class="slds-m-left_small" variant="brand" label="Create Opportunity"
+            onclick={handleFinalCreate} disabled={isLoading}>
+          </lightning-button>
+        </div>
+
+
+      </div>
+    </section>
+  </template>

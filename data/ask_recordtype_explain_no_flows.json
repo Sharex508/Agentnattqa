@@ -1,0 +1,125 @@
+{
+  "question": "Explain record type Opportunity.CONTAINER_Opportunity",
+  "intent": "meta_inventory_explain",
+  "routing_family": "meta_inventory",
+  "handler": "meta_inventory_explain",
+  "resolved": {
+    "object_name": "Opportunity",
+    "field_name": "CONTAINER_Opportunity",
+    "full_field_name": null,
+    "metadata_type": "recordType",
+    "metadata_folder": "objects",
+    "endpoint": null,
+    "token": "Opportunity",
+    "approval_process_name": null,
+    "approval_process_full_name": null,
+    "confidence": 0.0,
+    "metadata_scope": "GLOBAL",
+    "metadata_child_folder": null,
+    "metadata_alias": "record type"
+  },
+  "answer_lines": [
+    "recordType: CONTAINER_Opportunity",
+    "Path: force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+    "Key facts:",
+    "- label: CONTAINER Opportunity",
+    "- active: true",
+    "- description: Container opportunity report type for sales user",
+    "- businessProcess: CONTAINER Opportunity Sales Process"
+  ],
+  "evidence": [
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "2: <RecordType xmlns=\"http://soap.sforce.com/2006/04/metadata\">",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "3: <fullName>CONTAINER_Opportunity</fullName>",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "4: <active>true</active>",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "6: <compactLayoutAssignment>CONTAINER_Opportunity</compactLayoutAssignment>",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "8: <label>CONTAINER Opportunity</label>",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "12: <fullName>Daikin</fullName>",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "16: <fullName>Other</fullName>",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "20: <fullName>Star Cool</fullName>",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "24: <fullName>Taylor</fullName>",
+      "confidence": 1.0
+    },
+    {
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "line_no": null,
+      "snippet": "28: <fullName>Thermoking</fullName>",
+      "confidence": 1.0
+    }
+  ],
+  "items": [
+    {
+      "name": "CONTAINER_Opportunity",
+      "path": "force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+      "type_key": "recordType",
+      "object_name": null
+    }
+  ],
+  "count": 1,
+  "error": null,
+  "llm_used": false,
+  "llm_model": null,
+  "llm_calls": 0,
+  "llm_mode": "disabled",
+  "llm_mode_requested": "disabled",
+  "llm_mode_used": "disabled",
+  "llm_prompt_tokens_est": null,
+  "llm_latency_ms": null,
+  "ollama_latency_ms": null,
+  "llm_error": null,
+  "ollama_error": null,
+  "evidence_pack_stats": null,
+  "llm_answer": null,
+  "llm_answer_lines": [],
+  "deterministic_answer_lines": [
+    "recordType: CONTAINER_Opportunity",
+    "Path: force-app/main/default/objects/Opportunity/recordTypes/CONTAINER_Opportunity.recordType-meta.xml",
+    "Key facts:",
+    "- label: CONTAINER Opportunity",
+    "- active: true",
+    "- description: Container opportunity report type for sales user",
+    "- businessProcess: CONTAINER Opportunity Sales Process"
+  ]
+}

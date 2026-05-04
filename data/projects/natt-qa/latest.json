@@ -1,0 +1,195 @@
+{
+  "active_repo_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/repos/local/natt-qa",
+  "backend_instance": "F4N0WY2JLH",
+  "backend_reachable": true,
+  "branch": "main",
+  "clone_url": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/carrierhvac-asia-natt-sfdx-9c591a9387a6",
+  "created_ts": "2026-04-21T09:39:02Z",
+  "current_step": "ngrok",
+  "health_url": "http://127.0.0.1:8001/sf-repo-ai/health",
+  "logs": [
+    {
+      "message": "Backend Workspace Ready: Validating the current backend workspace.",
+      "ts": "2026-04-21T09:39:02Z"
+    },
+    {
+      "message": "Backend Workspace Ready: The backend workspace is already running and ready.",
+      "ts": "2026-04-21T09:39:02Z"
+    },
+    {
+      "message": "Install Dependencies: Installing backend dependencies from requirements.txt.",
+      "ts": "2026-04-21T09:39:02Z"
+    },
+    {
+      "message": "Install Dependencies: Backend dependencies are installed.",
+      "ts": "2026-04-21T09:39:02Z"
+    },
+    {
+      "message": "Repository Access: Validating repository access.",
+      "ts": "2026-04-21T09:39:02Z"
+    },
+    {
+      "message": "Repository Access: Local source path found: /Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/carrierhvac-asia-natt-sfdx-9c591a9387a6",
+      "ts": "2026-04-21T09:39:02Z"
+    },
+    {
+      "message": "Clone Salesforce Repo: Cloning or refreshing the Salesforce metadata repository.",
+      "ts": "2026-04-21T09:39:02Z"
+    },
+    {
+      "message": "Clone Salesforce Repo: Salesforce repository is available on the backend.",
+      "ts": "2026-04-21T09:39:16Z"
+    },
+    {
+      "message": "Build Indexes: Building the metadata intelligence index.",
+      "ts": "2026-04-21T09:39:16Z"
+    },
+    {
+      "message": "Build Indexes: Metadata index build completed.",
+      "ts": "2026-04-21T09:39:21Z"
+    },
+    {
+      "message": "Build Dependency Graph: Building the dependency graph.",
+      "ts": "2026-04-21T09:39:21Z"
+    },
+    {
+      "message": "Build Dependency Graph: Dependency graph build completed and repo activated.",
+      "ts": "2026-04-21T09:39:58Z"
+    },
+    {
+      "message": "API Health Check: Validating the API server health endpoint.",
+      "ts": "2026-04-21T09:39:58Z"
+    },
+    {
+      "message": "API Health Check: API server health check succeeded.",
+      "ts": "2026-04-21T09:39:58Z"
+    },
+    {
+      "message": "Start ngrok: Starting or reusing the ngrok tunnel.",
+      "ts": "2026-04-21T09:39:58Z"
+    },
+    {
+      "message": "Start ngrok: ngrok tunnel is ready.",
+      "ts": "2026-04-21T09:39:58Z"
+    }
+  ],
+  "message": "Environment setup resumed.",
+  "missing_inputs": [],
+  "name": "NATT QA",
+  "next_actions": [],
+  "ngrok_public_url": "https://picky-wabbly-shaunna.ngrok-free.dev",
+  "project_namespace": "natt-qa",
+  "provider": "local",
+  "requires_user_input": false,
+  "run_exists": true,
+  "run_id": "e6792376-38ff-40db-bde9-8088fed57b0b",
+  "start_ngrok": true,
+  "status": "READY",
+  "steps": [
+    {
+      "details": {
+        "root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai"
+      },
+      "finished_ts": "2026-04-21T09:39:02Z",
+      "key": "backend_ready",
+      "label": "Backend Workspace Ready",
+      "message": "The backend workspace is already running and ready.",
+      "started_ts": "2026-04-21T09:39:02Z",
+      "status": "SUCCEEDED",
+      "updated_ts": "2026-04-21T09:39:02Z"
+    },
+    {
+      "details": {
+        "command": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/.venv/bin/python -m pip install -r /Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/requirements.txt"
+      },
+      "finished_ts": "2026-04-21T09:39:02Z",
+      "key": "dependencies",
+      "label": "Install Dependencies",
+      "message": "Backend dependencies are installed.",
+      "started_ts": "2026-04-21T09:39:02Z",
+      "status": "SUCCEEDED",
+      "updated_ts": "2026-04-21T09:39:02Z"
+    },
+    {
+      "details": {
+        "auth_mode": "local_path"
+      },
+      "finished_ts": "2026-04-21T09:39:02Z",
+      "key": "repo_access",
+      "label": "Repository Access",
+      "message": "Local source path found: /Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/carrierhvac-asia-natt-sfdx-9c591a9387a6",
+      "started_ts": "2026-04-21T09:39:02Z",
+      "status": "SUCCEEDED",
+      "updated_ts": "2026-04-21T09:39:02Z"
+    },
+    {
+      "details": {
+        "branch": "main",
+        "local_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/repos/local/natt-qa"
+      },
+      "finished_ts": "2026-04-21T09:39:16Z",
+      "key": "clone_repo",
+      "label": "Clone Salesforce Repo",
+      "message": "Salesforce repository is available on the backend.",
+      "started_ts": "2026-04-21T09:39:02Z",
+      "status": "SUCCEEDED",
+      "updated_ts": "2026-04-21T09:39:16Z"
+    },
+    {
+      "details": {
+        "command": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/.venv/bin/python -m sf_repo_ai.cli index --repo /Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/repos/local/natt-qa",
+        "summary": "meta: approval_processes=35 sharing_rules=162 meta_refs_indexed=0 metadata_catalog=115 meta_ref_files=0\nindex complete: total=23877 indexed=0 skipped=23877 deleted=0 errors=0"
+      },
+      "finished_ts": "2026-04-21T09:39:21Z",
+      "key": "build_index",
+      "label": "Build Indexes",
+      "message": "Metadata index build completed.",
+      "started_ts": "2026-04-21T09:39:16Z",
+      "status": "SUCCEEDED",
+      "updated_ts": "2026-04-21T09:39:21Z"
+    },
+    {
+      "details": {
+        "command": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/.venv/bin/python -m sf_repo_ai.cli graph-build --repo /Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/repos/local/natt-qa",
+        "summary": "graph build complete: nodes=19552 edges=1883957 flow_edges=3094 trigger_edges=27 apex_edges=7254 metadata_edges=1873582"
+      },
+      "finished_ts": "2026-04-21T09:39:58Z",
+      "key": "build_graph",
+      "label": "Build Dependency Graph",
+      "message": "Dependency graph build completed and repo activated.",
+      "started_ts": "2026-04-21T09:39:21Z",
+      "status": "SUCCEEDED",
+      "updated_ts": "2026-04-21T09:39:58Z"
+    },
+    {
+      "details": {
+        "health_url": "http://127.0.0.1:8001/sf-repo-ai/health",
+        "response": {
+          "service": "sf-repo-ai-adapter",
+          "status": "ok"
+        }
+      },
+      "finished_ts": "2026-04-21T09:39:58Z",
+      "key": "api_health",
+      "label": "API Health Check",
+      "message": "API server health check succeeded.",
+      "started_ts": "2026-04-21T09:39:58Z",
+      "status": "SUCCEEDED",
+      "updated_ts": "2026-04-21T09:39:58Z"
+    },
+    {
+      "details": {
+        "public_url": "https://picky-wabbly-shaunna.ngrok-free.dev",
+        "status": "reused"
+      },
+      "finished_ts": "2026-04-21T09:39:58Z",
+      "key": "ngrok",
+      "label": "Start ngrok",
+      "message": "ngrok tunnel is ready.",
+      "started_ts": "2026-04-21T09:39:58Z",
+      "status": "SUCCEEDED",
+      "updated_ts": "2026-04-21T09:39:58Z"
+    }
+  ],
+  "updated_ts": "2026-04-21T09:40:09Z"
+}

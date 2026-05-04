@@ -1,0 +1,99 @@
+<template>
+    <lightning-quick-action-panel header="Run Prompt">
+        <div class="slds-p-around_medium">
+            <lightning-combobox
+                name="prompt"
+                label="Select Prompt"
+                options={promptOptions}
+                value={selectedPromptId}
+                onchange={handlePromptChange}
+                placeholder="Choose a prompt">
+            </lightning-combobox>
+
+            <div class="slds-m-top_medium">
+                <lightning-input
+                    name="endpointUrl"
+                    label="Endpoint URL (optional)"
+                    value={endpointUrlOverride}
+                    onchange={handleEndpointChange}
+                    placeholder="https://<your-ngrok-host>/sf-repo-ai/feature-explain">
+                </lightning-input>
+                <p class="slds-text-color_weak slds-m-top_x-small">
+                    Leave empty to use org defaults from PromptRunner_Config__mdt.
+                </p>
+            </div>
+
+            <div class="slds-m-top_small">
+                <lightning-input
+                    name="modelName"
+                    label="Model"
+                    value={modelName}
+                    onchange={handleModelChange}>
+                </lightning-input>
+            </div>
+
+            <template if:true={isPromptContextPage}>
+                <div class="slds-m-top_medium">
+                    <lightning-input
+                        name="contextRecordId"
+                        label="Target Record Id"
+                        value={contextRecordIdOverride}
+                        onchange={handleContextRecordChange}
+                        placeholder="Enter Account/Case/etc record Id">
+                    </lightning-input>
+                    <p class="slds-text-color_weak slds-m-top_x-small">
+                        You are running from a Prompt record. Provide the target business record Id.
+                    </p>
+                </div>
+            </template>
+            <template if:false={isPromptContextPage}>
+                <p class="slds-text-color_weak slds-m-top_small">
+                    Target record is taken from the current page automatically.
+                </p>
+            </template>
+
+            <div class="slds-m-top_medium slds-grid slds-gutters_small">
+                <div>
+                    <lightning-button variant="brand" label="Run" onclick={handleRun} disabled={isRunDisabled}></lightning-button>
+                </div>
+                <div>
+                    <lightning-button variant="neutral" label="Close" onclick={handleClose}></lightning-button>
+                </div>
+            </div>
+
+            <template if:true={isRunning}>
+                <div class="slds-m-top_medium">
+                    <lightning-spinner size="small" alternative-text="Running prompt"></lightning-spinner>
+                </div>
+            </template>
+
+            <template if:true={hasResponse}>
+                <div class="slds-m-top_large">
+                    <template if:true={errorMessage}>
+                        <lightning-formatted-rich-text value={errorMessage}></lightning-formatted-rich-text>
+                    </template>
+
+                    <template if:true={responseText}>
+                        <p class="slds-text-title_bold">Response</p>
+                        <lightning-formatted-text value={responseText}></lightning-formatted-text>
+                    </template>
+
+                    <template if:true={runId}>
+                        <p class="slds-m-top_small">Run: <a href={runUrl} target="_blank">{runId}</a></p>
+                    </template>
+
+                    <template if:true={stepCount}>
+                        <p class="slds-m-top_x-small">Steps executed: {stepCount} | Latency: {latencyMs} ms</p>
+                    </template>
+
+                    <template if:true={warnings.length}>
+                        <p class="slds-m-top_small slds-text-title_bold">Warnings</p>
+                        <template for:each={warnings} for:item="w">
+                            <p key={w}>- {w}</p>
+                        </template>
+                    </template>
+                </div>
+            </template>
+        </div>
+    </lightning-quick-action-panel>
+</template>

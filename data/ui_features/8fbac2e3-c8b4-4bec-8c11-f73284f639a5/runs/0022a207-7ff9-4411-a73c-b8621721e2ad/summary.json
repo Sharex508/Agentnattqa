@@ -1,0 +1,32 @@
+{
+  "run_id": "0022a207-7ff9-4411-a73c-b8621721e2ad",
+  "feature_id": "8fbac2e3-c8b4-4bec-8c11-f73284f639a5",
+  "feature_name": "NATT NPS Feedback Record Review",
+  "target_org_alias": "NATTQA",
+  "started_ts": "2026-04-30T10:37:14Z",
+  "status": "FAILED",
+  "error": "goto step requires a url.",
+  "finished_ts": "2026-04-30T10:37:20Z",
+  "current_url": "https://carrier-global--nattqa.sandbox.my.salesforce.com/secur/frontdoor.jsp?sid=00Ddz000002BY0S%21AQEAQOom.WETbBFCIbDvxmk.ZmrHh8BlXhhNu1vSJrUb6YZwjAsoj9aHhkHSko4IxLgKebkE3cqJ5XMqV1B.ZMPQwCYIy6qe&retURL=/lightning/o/nps_Feedback__c/list",
+  "step_results": [
+    {
+      "step_index": 0,
+      "step_name": "Open Response list",
+      "action_type": "goto",
+      "selector": null,
+      "expected_text": null,
+      "status": "FAILED",
+      "started_ts": "2026-04-30T10:37:15Z",
+      "finished_ts": "2026-04-30T10:37:20Z",
+      "screenshot_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/0022a207-7ff9-4411-a73c-b8621721e2ad/screenshots/01-Open-Response-list.png",
+      "error_text": "goto step requires a url.",
+      "result": null
+    }
+  ],
+  "artifacts": {
+    "artifact_root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/0022a207-7ff9-4411-a73c-b8621721e2ad",
+    "trace_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/0022a207-7ff9-4411-a73c-b8621721e2ad/trace/0022a207-7ff9-4411-a73c-b8621721e2ad.zip",
+    "video_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/0022a207-7ff9-4411-a73c-b8621721e2ad/video/page@24ab315f409b77452f844ab2606e59d6.webm",
+    "screenshot_root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/0022a207-7ff9-4411-a73c-b8621721e2ad/screenshots"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "run_id": "9ab6e3af-448d-4134-b1bd-bdf0aaf27ebd",
+  "feature_id": "8fbac2e3-c8b4-4bec-8c11-f73284f639a5",
+  "feature_name": "NATT NPS Feedback Record Review",
+  "target_org_alias": "NATTQA",
+  "started_ts": "2026-04-30T10:37:58Z",
+  "status": "FAILED",
+  "error": "Page.goto: net::ERR_ABORTED at https://carrier-global--nattqa.sandbox.my.salesforce.com/lightning/o/nps_Feedback__c/list\nCall log:\n  - navigating to \"https://carrier-global--nattqa.sandbox.my.salesforce.com/lightning/o/nps_Feedback__c/list\", waiting until \"domcontentloaded\"\n",
+  "finished_ts": "2026-04-30T10:38:03Z",
+  "current_url": "https://carrier-global--nattqa.sandbox.my.salesforce.com/secur/frontdoor.jsp?sid=00Ddz000002BY0S%21AQEAQOom.WETbBFCIbDvxmk.ZmrHh8BlXhhNu1vSJrUb6YZwjAsoj9aHhkHSko4IxLgKebkE3cqJ5XMqV1B.ZMPQwCYIy6qe&retURL=/lightning/o/nps_Feedback__c/list",
+  "step_results": [
+    {
+      "step_index": 0,
+      "step_name": "Open Response list",
+      "action_type": "goto",
+      "selector": null,
+      "expected_text": null,
+      "status": "FAILED",
+      "started_ts": "2026-04-30T10:37:59Z",
+      "finished_ts": "2026-04-30T10:38:03Z",
+      "screenshot_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/9ab6e3af-448d-4134-b1bd-bdf0aaf27ebd/screenshots/01-Open-Response-list.png",
+      "error_text": "Page.goto: net::ERR_ABORTED at https://carrier-global--nattqa.sandbox.my.salesforce.com/lightning/o/nps_Feedback__c/list\nCall log:\n  - navigating to \"https://carrier-global--nattqa.sandbox.my.salesforce.com/lightning/o/nps_Feedback__c/list\", waiting until \"domcontentloaded\"\n",
+      "result": null
+    }
+  ],
+  "artifacts": {
+    "artifact_root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/9ab6e3af-448d-4134-b1bd-bdf0aaf27ebd",
+    "trace_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/9ab6e3af-448d-4134-b1bd-bdf0aaf27ebd/trace/9ab6e3af-448d-4134-b1bd-bdf0aaf27ebd.zip",
+    "video_path": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/9ab6e3af-448d-4134-b1bd-bdf0aaf27ebd/video/page@115fb6e7809b0904cc23de63c93bfe25.webm",
+    "screenshot_root": "/Users/harshavardhansarrabu/Documents/NATT Dev Repo/sf_repo_ai/data/ui_features/8fbac2e3-c8b4-4bec-8c11-f73284f639a5/runs/9ab6e3af-448d-4134-b1bd-bdf0aaf27ebd/screenshots"
+  }
+}

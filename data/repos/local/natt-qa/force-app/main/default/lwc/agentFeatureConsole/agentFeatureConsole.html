@@ -1,0 +1,529 @@
+<template>
+    <div class={shellClass}>
+        <section class="workbench-sidebar">
+            <div class="sidebar-block hero-block">
+                <p class="eyebrow">AI Agent Workbench</p>
+                <h1>Unified Salesforce Console</h1>
+                <p class="hero-copy">
+                    Run repo search, guided development, feature explain, prompt execution, and debug analysis from one workspace.
+                </p>
+            </div>
+
+            <div class="sidebar-block controls-block">
+                <div class="environment-summary">
+                    <p class="environment-summary-label">Target Org / Environment</p>
+                    <dl class="environment-summary-list">
+                        <div>
+                            <dt>Org</dt>
+                            <dd>{orgNameLabel}</dd>
+                        </div>
+                        <div>
+                            <dt>Domain</dt>
+                            <dd>{orgDomainLabel}</dd>
+                        </div>
+                        <div>
+                            <dt>Endpoint Base</dt>
+                            <dd>{effectiveEndpointBaseLabel}</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <lightning-input
+                    class="control-spacing"
+                    type="toggle"
+                    name="endpointOverride"
+                    label="Advanced Endpoint Override"
+                    message-toggle-active="Enabled"
+                    message-toggle-inactive="Disabled"
+                    checked={showEndpointOverride}
+                    onchange={handleEndpointOverrideToggle}>
+                </lightning-input>
+
+                <template if:true={showEndpointOverride}>
+                    <lightning-input
+                        class="control-spacing"
+                        name="endpoint"
+                        label={endpointOverrideLabel}
+                        value={endpointUrl}
+                        onchange={handleEndpointChange}
+                        placeholder={endpointOverridePlaceholder}>
+                    </lightning-input>
+                </template>
+
+                <template if:true={isPromptRunFeature}>
+                    <p class="control-label control-spacing">Prompt</p>
+                    <lightning-combobox
+                        class="sidebar-combobox"
+                        name="prompt"
+                        label="Prompt"
+                        variant="label-hidden"
+                        value={selectedPromptId}
+                        options={promptOptions}
+                        onchange={handlePromptChange}
+                        placeholder="Choose a prompt">
+                    </lightning-combobox>
+
+                    <template if:true={showPromptTargetInput}>
+                        <lightning-input
+                            class="control-spacing"
+                            name="targetRecord"
+                            label="Target Record Id"
+                            value={contextRecordIdOverride}
+                            onchange={handleContextRecordChange}
+                            placeholder={promptTargetPlaceholder}>
+                        </lightning-input>
+                        <p class="prompt-target-help">{promptTargetHelpText}</p>
+                    </template>
+                </template>
+            </div>
+
+            <div class="sidebar-block repo-setup-block">
+                <p class="section-title">Environment Setup</p>
+                <p class="repo-setup-copy">Provide the repo details once, then start setup. The backend will clone the repo, build indexes, validate health, and start ngrok.</p>
+
+                <p class="control-label control-spacing">Provider</p>
+                <lightning-combobox
+                    class="sidebar-combobox"
+                    name="repoProvider"
+                    label="Provider"
+                    variant="label-hidden"
+                    value={repoProvider}
+                    options={repoProviderOptions}
+                    onchange={handleRepoProviderChange}>
+                </lightning-combobox>
+
+                <lightning-input
+                    class="control-spacing sidebar-input"
+                    name="repoCloneUrl"
+                    label="Repository URL"
+                    value={repoCloneUrl}
+                    onchange={handleRepoCloneUrlChange}
+                    placeholder="https://bitbucket.org/workspace/repo.git">
+                </lightning-input>
+
+                <lightning-input
+                    class="control-spacing sidebar-input"
+                    name="repoBranch"
+                    label="Branch"
+                    value={repoBranch}
+                    onchange={handleRepoBranchChange}
+                    placeholder="main or atlasqa">
+                </lightning-input>
+
+                <lightning-input
+                    class="control-spacing sidebar-input"
+                    name="repoProjectName"
+                    label="Project Name"
+                    value={repoProjectName}
+                    onchange={handleRepoProjectNameChange}
+                    placeholder="Logical repo name">
+                </lightning-input>
+
+                <lightning-input
+                    class="control-spacing sidebar-input"
+                    name="projectNamespace"
+                    label="Project Namespace"
+                    value={projectNamespace}
+                    onchange={handleProjectNamespaceChange}
+                    placeholder="natt-qa or ett-dev">
+                </lightning-input>
+
+                <lightning-input
+                    class="control-spacing"
+                    type="toggle"
+                    name="setupStartNgrok"
+                    label="Start ngrok at the end"
+                    message-toggle-active="Yes"
+                    message-toggle-inactive="No"
+                    checked={setupStartNgrok}
+                    onchange={handleSetupNgrokToggle}>
+                </lightning-input>
+
+                <div class="control-spacing repo-summary">
+                    <p class="repo-summary-label">Setup Status</p>
+                    <dl class="repo-summary-list">
+                        <div>
+                            <dt>Namespace</dt>
+                            <dd>{projectNamespaceLabel}</dd>
+                        </div>
+                        <div>
+                            <dt>Status</dt>
+                            <dd>{environmentSetupStatusLabel}</dd>
+                        </div>
+                        <div>
+                            <dt>Active Repo</dt>
+                            <dd>{repoActiveNameLabel}</dd>
+                        </div>
+                        <div>
+                            <dt>Bitbucket</dt>
+                            <dd>{repoConnectionStatusLabel}</dd>
+                        </div>
+                        <div>
+                            <dt>ngrok</dt>
+                            <dd>{environmentSetupNgrokLabel}</dd>
+                        </div>
+                        <div>
+                            <dt>Message</dt>
+                            <dd>{environmentSetupMessageLabel}</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <template if:true={showEnvironmentSetupNextActions}>
+                    <div class="control-spacing repo-summary">
+                        <p class="repo-summary-label">Next Actions</p>
+                        <ul class="setup-next-actions">
+                            <template for:each={environmentSetupNextActions} for:item="action">
+                                <li key={action}>{action}</li>
+                            </template>
+                        </ul>
+                    </div>
+                </template>
+
+                <div class="repo-action-row">
+                    <lightning-button
+                        label="Refresh"
+                        variant="neutral"
+                        onclick={handleRefreshRepoSetup}
+                        disabled={isRepoActionDisabled}>
+                    </lightning-button>
+                    <template if:true={showBitbucketConnectAction}>
+                        <lightning-button
+                            label="Connect Bitbucket"
+                            variant="neutral"
+                            onclick={handleStartBitbucketConnect}
+                            disabled={isRepoActionDisabled}>
+                        </lightning-button>
+                    </template>
+                    <lightning-button
+                        label={startSetupButtonLabel}
+                        variant="brand"
+                        onclick={handleStartEnvironmentSetup}
+                        disabled={isRepoActionDisabled}>
+                    </lightning-button>
+                    <template if:true={isEnvironmentSetupWaiting}>
+                        <lightning-button
+                            label="Continue Setup"
+                            variant="neutral"
+                            onclick={handleContinueEnvironmentSetup}
+                            disabled={isRepoActionDisabled}>
+                        </lightning-button>
+                    </template>
+                </div>
+            </div>
+
+            <div class="sidebar-block roadmap-block">
+                <p class="section-title">Delivery Flow</p>
+                <ul class="timeline-list">
+                    <li>Plan Review</li>
+                    <li>Implementation Approval</li>
+                    <li>Deployment Approval</li>
+                    <li>Validate</li>
+                </ul>
+                <p class="roadmap-note">Approval cards now stay inside the same chat thread. Session state is stored locally so refresh does not clear the workspace.</p>
+            </div>
+        </section>
+
+        <section class="workbench-main">
+            <div class="thread-header">
+                <div>
+                    <p class="thread-kicker">{selectedFeatureLabel}</p>
+                    <h2>{selectedFeatureDescription}</h2>
+                </div>
+                <div class="thread-header-actions">
+                    <div class="header-feature-switch">
+                        <lightning-combobox
+                            class="header-feature-combobox"
+                            name="feature"
+                            label="Feature"
+                            variant="label-hidden"
+                            value={selectedFeature}
+                            options={featureOptions}
+                            onchange={handleFeatureChange}>
+                        </lightning-combobox>
+                    </div>
+                    <lightning-button label="Clear Session" variant="neutral" onclick={handleClearSession}></lightning-button>
+                    <template if:true={isRunning}>
+                        <lightning-spinner size="small" alternative-text="Running"></lightning-spinner>
+                    </template>
+                </div>
+            </div>
+
+            <div class="thread-body">
+                <template if:true={isUiAutomationFeature}>
+                    <c-ui-feature-console></c-ui-feature-console>
+                </template>
+
+                <template if:false={isUiAutomationFeature}>
+                    <template if:true={hasMessages}>
+                        <template for:each={messages} for:item="message">
+                            <article key={message.id} class={message.articleClass}>
+                                <div class={message.bubbleClass}>
+                                    <p class="message-role">{message.roleLabel}</p>
+                                    <template if:true={message.title}>
+                                        <p class="message-title">{message.title}</p>
+                                    </template>
+                                    <p class="message-text">{message.text}</p>
+
+                                    <template if:true={message.showMetadata}>
+                                        <div class="message-meta-grid">
+                                            <div>
+                                                <span class="meta-label">Model</span>
+                                                <span>{message.model}</span>
+                                            </div>
+                                            <div>
+                                                <span class="meta-label">Endpoint</span>
+                                                <span>{message.endpointUsed}</span>
+                                            </div>
+                                            <div>
+                                                <span class="meta-label">Captured</span>
+                                                <span>{message.capturedAt}</span>
+                                            </div>
+                                            <div>
+                                                <span class="meta-label">Logs</span>
+                                                <span>{message.logCount}</span>
+                                            </div>
+                                        </div>
+                                    </template>
+
+                                    <template if:true={message.showApprovalCard}>
+                                        <div class="approval-card">
+                                            <p class="message-section-title">Approval Flow</p>
+                                            <p class="approval-message">{message.approvalMessage}</p>
+                                            <div class="approval-steps">
+                                                <template for:each={message.approvalStepDetails} for:item="step">
+                                                    <span key={step.key} class={step.badgeClass}>{step.label}</span>
+                                                </template>
+                                            </div>
+                                            <p class="approval-status">{message.approvalStageLabel}</p>
+                                            <template if:true={message.canApprove}>
+                                                <lightning-button
+                                                    label={message.approvalActionLabel}
+                                                    variant="neutral"
+                                                    data-message-id={message.id}
+                                                    onclick={handleApprovalAction}>
+                                                </lightning-button>
+                                            </template>
+                                        </div>
+                                    </template>
+
+                                    <template if:true={message.showWarnings}>
+                                        <div class="message-section">
+                                            <p class="message-section-title">Warnings</p>
+                                            <template for:each={message.warnings} for:item="warning">
+                                                <p key={warning} class="message-list-item">{warning}</p>
+                                            </template>
+                                        </div>
+                                    </template>
+
+                                    <template if:true={message.showNextActions}>
+                                        <div class="message-section">
+                                            <p class="message-section-title">Next Actions</p>
+                                            <template for:each={message.nextActions} for:item="action">
+                                                <p key={action} class="message-list-item">{action}</p>
+                                            </template>
+                                        </div>
+                                    </template>
+
+                                    <template if:true={message.showComponents}>
+                                        <div class="message-section">
+                                            <p class="message-section-title">Components</p>
+                                            <template for:each={message.components} for:item="component">
+                                                <div key={component.key} class="message-link-row">
+                                                    <template if:true={component.url}>
+                                                        <lightning-formatted-url
+                                                            value={component.url}
+                                                            label={component.label}
+                                                            target="_blank">
+                                                        </lightning-formatted-url>
+                                                    </template>
+                                                    <template if:false={component.url}>
+                                                        <p class="message-list-item">{component.label}</p>
+                                                    </template>
+                                                    <template if:true={component.description}>
+                                                        <p class="message-list-subtext">{component.description}</p>
+                                                    </template>
+                                                </div>
+                                            </template>
+                                        </div>
+                                    </template>
+
+                                    <template if:true={message.showLinks}>
+                                        <div class="message-section">
+                                            <p class="message-section-title">Artifacts</p>
+                                            <template for:each={message.links} for:item="link">
+                                                <div key={link.key} class="message-link-row">
+                                                    <lightning-formatted-url
+                                                        value={link.url}
+                                                        label={link.label}
+                                                        target="_blank">
+                                                    </lightning-formatted-url>
+                                                    <template if:true={link.description}>
+                                                        <p class="message-list-subtext">{link.description}</p>
+                                                    </template>
+                                                </div>
+                                            </template>
+                                        </div>
+                                    </template>
+
+                                    <template if:true={message.showRunSummary}>
+                                        <div class="message-section">
+                                            <p class="message-section-title">Prompt Run</p>
+                                            <p class="message-list-item">Run Id: {message.runId}</p>
+                                            <p class="message-list-item">Steps: {message.stepCount}</p>
+                                            <p class="message-list-item">Latency: {message.latencyMs} ms</p>
+                                        </div>
+                                    </template>
+                                </div>
+                            </article>
+                        </template>
+                    </template>
+
+                    <template if:false={hasMessages}>
+                        <div class="empty-state">
+                            <p class="empty-state-title">Start with a feature</p>
+                            <p class="empty-state-copy">
+                                Pick the feature, choose the model, and send the first request. Results, impacted components, file links, and approval stages stay in one threaded history.
+                            </p>
+                        </div>
+                    </template>
+                </template>
+            </div>
+
+            <template if:false={isUiAutomationFeature}>
+            <div class="composer-shell">
+                <template if:false={isPromptRunFeature}>
+                    <lightning-textarea
+                        name="input"
+                        label={composerLabel}
+                        value={userInput}
+                        onchange={handleInputChange}
+                        onkeydown={handleInputKeyDown}
+                        placeholder={composerPlaceholder}
+                        variant="label-hidden">
+                    </lightning-textarea>
+                </template>
+
+                <template if:true={isPromptRunFeature}>
+                    <div class="prompt-run-helper">
+                        <p class="prompt-run-title">Prompt execution is part of the same console now.</p>
+                        <p class="prompt-run-copy">Select the prompt on the left, confirm the target record, and run it here.</p>
+                    </div>
+                </template>
+
+                <div class="composer-toolbar">
+                    <div class="composer-select-grid">
+                        <div class="composer-field">
+                            <p class="composer-label">Feature</p>
+                            <lightning-combobox
+                                class="composer-combobox compact-combobox"
+                                name="feature"
+                                label="Feature"
+                                variant="label-hidden"
+                                value={selectedFeature}
+                                options={featureOptions}
+                                onchange={handleFeatureChange}>
+                            </lightning-combobox>
+                        </div>
+
+                        <div class="composer-field">
+                            <p class="composer-label">Model</p>
+                            <lightning-combobox
+                                class="composer-combobox compact-combobox"
+                                name="model"
+                                label="Model"
+                                variant="label-hidden"
+                                value={selectedModel}
+                                options={modelOptions}
+                                onchange={handleModelSelectionChange}>
+                            </lightning-combobox>
+                        </div>
+
+                        <div class="composer-theme-toggle">
+                            <lightning-input
+                                type="toggle"
+                                name="themeMode"
+                                variant="label-hidden"
+                                label="Dark Mode"
+                                message-toggle-active="Dark"
+                                message-toggle-inactive="Light"
+                                checked={isDarkMode}
+                                onchange={handleThemeToggle}>
+                            </lightning-input>
+                        </div>
+
+                        <template if:true={isTestScriptFeature}>
+                            <div class="composer-field composer-attachment-field">
+                                <p class="composer-label">Attachment</p>
+                                <lightning-file-upload
+                                    class="compact-upload"
+                                    label="Upload"
+                                    name="testScriptUpload"
+                                    multiple
+                                    accept={acceptedTestScriptFormats}
+                                    record-id={recordId}
+                                    onuploadfinished={handleTestScriptUploadFinished}>
+                                </lightning-file-upload>
+                            </div>
+                        </template>
+                    </div>
+
+                    <template if:true={showCustomModelInput}>
+                        <lightning-input
+                            class="composer-custom-model compact-input"
+                            name="customModel"
+                            label="Custom Model"
+                            value={customModelName}
+                            onchange={handleCustomModelChange}
+                            placeholder="Enter backend model name">
+                        </lightning-input>
+                    </template>
+                </div>
+
+                <template if:true={isTestScriptFeature}>
+                    <div class="compact-attachment-summary">
+                        <p class="composer-hint compact-attachment-hint">Attach a document or video reference. Text files are summarized into the request; rich files stay attached as metadata for backend ingestion.</p>
+                        <template if:true={hasUploadedAttachments}>
+                            <div class="compact-attachment-list">
+                                <template for:each={uploadedAttachments} for:item="attachment">
+                                    <div key={attachment.key} class="compact-attachment-chip">
+                                        <div class="compact-attachment-copy">
+                                            <p class="compact-attachment-name">{attachment.name}</p>
+                                            <p class="compact-attachment-meta">{attachment.metadataLabel}</p>
+                                        </div>
+                                        <template if:true={attachment.previewUrl}>
+                                            <lightning-formatted-url
+                                                value={attachment.previewUrl}
+                                                label="Open"
+                                                target="_blank">
+                                            </lightning-formatted-url>
+                                        </template>
+                                        <lightning-button-icon
+                                            icon-name="utility:close"
+                                            variant="bare"
+                                            alternative-text="Remove"
+                                            title="Remove"
+                                            data-document-id={attachment.documentId}
+                                            onclick={handleRemoveAttachment}>
+                                        </lightning-button-icon>
+                                    </div>
+                                </template>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+
+                <div class="composer-actions">
+                    <p class="composer-hint">{composerHint}</p>
+                    <lightning-button
+                        variant="brand"
+                        label={runButtonLabel}
+                        onclick={handleRun}
+                        disabled={isRunDisabled}>
+                    </lightning-button>
+                </div>
+            </div>
+            </template>
+        </section>
+    </div>
+</template>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Unified Salesforce AI workbench for prompt execution, user story analysis, feature explain, and repo search.</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>AI Agent Workbench</label>
+    <navType>Standard</navType>
+    <tabs>standard-home</tabs>
+    <tabs>Agent_Feature_Console</tabs>
+    <tabs>Prompt__c</tabs>
+    <tabs>Rule__c</tabs>
+    <tabs>PromptRun__c</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>

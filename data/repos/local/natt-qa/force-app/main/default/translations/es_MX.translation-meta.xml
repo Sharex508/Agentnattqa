@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Translations xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customLabels>
+        <label>Nombre Cuenta</label>
+        <name>NATT_CustSearch_AccountName</name>
+    </customLabels>
+    <customLabels>
+        <label>Limpiar</label>
+        <name>NATT_CustSearch_Clear</name>
+    </customLabels>
+    <customLabels>
+        <label>No. Cliente</label>
+        <name>NATT_CustSearch_CustomerNumber</name>
+    </customLabels>
+    <customLabels>
+        <label>De</label>
+        <name>NATT_CustSearch_From</name>
+    </customLabels>
+    <customLabels>
+        <label>No. Orden JDE</label>
+        <name>NATT_CustSearch_JDE_SO_Number</name>
+    </customLabels>
+    <customLabels>
+        <label>Ultima Fecha Actualización</label>
+        <name>NATT_CustSearch_Last_Modified_Date</name>
+    </customLabels>
+    <customLabels>
+        <label>No. Orden</label>
+        <name>NATT_CustSearch_OrderNumber</name>
+    </customLabels>
+    <customLabels>
+        <label>Buscar Orden</label>
+        <name>NATT_CustSearch_OrderSearch</name>
+    </customLabels>
+    <customLabels>
+        <label>Monto Orden</label>
+        <name>NATT_CustSearch_Order_Amount</name>
+    </customLabels>
+    <customLabels>
+        <label>Fecha Inicio de Orden</label>
+        <name>NATT_CustSearch_Order_Start_Date</name>
+    </customLabels>
+    <customLabels>
+        <label>Tipo de Orden</label>
+        <name>NATT_CustSearch_Order_Type</name>
+    </customLabels>
+    <customLabels>
+        <label>No. Orden Compra</label>
+        <name>NATT_CustSearch_PO_Number</name>
+    </customLabels>
+    <customLabels>
+        <label>Pedidos de piezas CTM</label>
+        <name>NATT_CustSearch_PPO</name>
+    </customLabels>
+    <customLabels>
+        <label>No. Parte</label>
+        <name>NATT_CustSearch_PartNumber</name>
+    </customLabels>
+    <customLabels>
+        <label>No. Orden Compra/No. Cuenta</label>
+        <name>NATT_CustSearch_PoAccountNumber</name>
+    </customLabels>
+    <customLabels>
+        <label>Buscar</label>
+        <name>NATT_CustSearch_Search</name>
+    </customLabels>
+    <customLabels>
+        <label>Nombre de Destinatario</label>
+        <name>NATT_CustSearch_ShipToName</name>
+    </customLabels>
+    <customLabels>
+        <label>Estatus</label>
+        <name>NATT_CustSearch_Status</name>
+    </customLabels>
+    <customLabels>
+        <label>Hasta</label>
+        <name>NATT_CustSearch_To</name>
+    </customLabels>
+</Translations>

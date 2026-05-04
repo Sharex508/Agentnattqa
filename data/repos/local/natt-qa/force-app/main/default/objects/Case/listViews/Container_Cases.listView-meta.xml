@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Container_Cases</fullName>
+    <columns>CASES.CASE_NUMBER</columns>
+    <columns>Equipment__c</columns>
+    <columns>Container_Component__c</columns>
+    <columns>OWNER_NAME</columns>
+    <columns>CONTAINER_Region__c</columns>
+    <columns>CASES.SUBJECT</columns>
+    <columns>CASES.STATUS</columns>
+    <columns>CASES.CREATED_DATE</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>CASES.TYPE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>CASES.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Case.Container_Aftermarket_Parts</value>
+    </filters>
+    <label>Container Cases</label>
+    <sharedTo>
+        <group>CONTAINER_FSM_APO_Case</group>
+        <group>CONTAINER_FSM_EMEA_Case</group>
+        <group>CONTAINER_FSM_NAO_Case</group>
+        <group>CONTAINER_Global_Sales_Director</group>
+    </sharedTo>
+</ListView>

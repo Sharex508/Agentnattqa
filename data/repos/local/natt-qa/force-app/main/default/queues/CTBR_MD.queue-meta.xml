@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Queue Creation CTBR MD on salesforce CTBR Instance</description>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>CTBR MD</name>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>
